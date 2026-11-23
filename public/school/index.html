@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>School of Testing</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/school.css">
+</head>
+<body>
+  <div id="layout">
+    <div id="school-column">
+      <div class="rail">
+        <button type="button" id="show-school" data-i18n="ui.title">School of Testing</button>
+      </div>
+      <div class="school-wrap" id="school-wrap">
+        <header class="school-header border-bottom bg-white px-3 py-2">
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <div class="me-auto">
+              <div class="fw-semibold lh-sm" data-i18n="ui.title">School of Testing</div>
+              <div class="small text-secondary"><span data-i18n="ui.subtitle">Security</span> · <span id="progress">0 / 15</span></div>
+            </div>
+            <select id="lang-picker" class="form-select form-select-sm w-auto" aria-label="Language" data-i18n-aria-label="ui.language" hidden></select>
+            <button type="button" class="btn btn-outline-secondary btn-sm" id="reset" data-i18n="ui.reset">Reset app</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm" id="clear-marks" data-i18n="ui.clearMarks">Clear marks</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm" id="toggle" aria-expanded="true" aria-controls="school-column" data-i18n="ui.hide">Hide</button>
+          </div>
+          <label class="lesson-picker d-flex align-items-center gap-2 mt-2 mb-1">
+            <span class="small text-secondary" data-i18n="ui.jumpTo">Jump to</span>
+            <select id="lesson-picker" class="form-select form-select-sm" aria-label="Jump to a lesson" data-i18n-aria-label="ui.jumpToLesson"></select>
+            <button type="button" class="btn btn-outline-secondary btn-sm text-nowrap" id="toggle-nav" aria-expanded="false" aria-controls="nav">All lessons</button>
+          </label>
+          <a id="app-link" class="small" target="_blank" rel="noopener noreferrer">Starting…</a>
+        </header>
+        <div class="school-body">
+          <nav id="nav" aria-label="Lessons" data-i18n-aria-label="ui.lessonsNav" hidden></nav>
+          <div id="lesson-scroll">
+            <article id="lesson" class="lesson"></article>
+          </div>
+        </div>
+      </div>
+      <div id="resizer" role="separator" aria-orientation="vertical" aria-label="Resize the school panel" data-i18n-aria-label="ui.resize" tabindex="0"></div>
+    </div>
+    <iframe id="app" name="fieldnotes" title="Field Notes, the application under test" data-i18n-title="ui.appFrame"></iframe>
+  </div>
+  <noscript><p>This school needs JavaScript for the lesson panel.</p></noscript>
+  <script type="module" src="/school.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "school-of-testing",
+  "version": "0.1.0",
+  "description": "A local school for hands-on security testing.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "i18n": "node scripts/i18n.js",
+    "reader": "node scripts/reader.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "express": "^4.21.2",
+    "pdf-lib": "^1.17.1"
+  }
+}

@@ -1,0 +1,24 @@
+# Installed by npm install — do not commit
+node_modules/
+
+# Generated at startup
+var/
+
+# Zip output from make-zip.ps1
+dist/
+
+# Reading copies from `npm run reader`
+reading/
+
+# Translation work files from `npm run i18n -- todo`
+*.todo.json
+
+# work material
+archive/
+E2E-testing/
+.cursor/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

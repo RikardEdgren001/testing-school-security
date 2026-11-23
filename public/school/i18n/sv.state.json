@@ -1,0 +1,2846 @@
+{
+  "group.looking": {
+    "src": "Looking",
+    "reviewed": true
+  },
+  "start.title": {
+    "src": "Start here",
+    "reviewed": true
+  },
+  "start.intro.p1": {
+    "src": "This panel is the school. The page beside it is Field Notes, the name of the band, and their notebook application. Field Notes does not mention lessons. Treat it the way you would treat an application a team asked you to test.",
+    "reviewed": true
+  },
+  "start.permission.p1": {
+    "src": "Field Notes listens on this machine only. On one port (default 6902) this panel is included, on another port (default 6901) only the application is run. Beware that a few tests only will work on the pure application without school panel.",
+    "reviewed": true
+  },
+  "start.intro.p3": {
+    "src": "This course is about web application security. It does not cover the servers, the network, or the accounts that run the application. Those areas are also very important.",
+    "reviewed": true
+  },
+  "start.intro.p2": {
+    "src": "Security testing belongs in ordinary testing. Any tester can reach every finding in this course. The skill is to understand what you saw, and who it affects, before you call it a bug.",
+    "reviewed": true
+  },
+  "start.the-people-in-the.heading": {
+    "src": "The people in the notebook",
+    "reviewed": true
+  },
+  "start.the-people-in-the.p1": {
+    "src": "Three accounts share this notebook, so you can see the same product as different people. Ada and Ben are the pair every lesson uses.",
+    "reviewed": true
+  },
+  "start.the-people-in-the.li1": {
+    "src": "Ada — username <code>ada</code>, password <code>ada</code>. She owns notes 1 and 3. She plays bass.",
+    "reviewed": true
+  },
+  "start.the-people-in-the.li2": {
+    "src": "Ben — username <code>ben</code>, password <code>ben</code>. He owns note 2, a private draft. He plays guitar.",
+    "reviewed": true
+  },
+  "start.the-people-in-the.li3": {
+    "src": "Cleo — username <code>cleo</code>, password <code>cleo</code>. She plays drums and has not written a note.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.heading": {
+    "src": "What this version covers",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li1": {
+    "src": "Missing instructions to the browser.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li2": {
+    "src": "A session cookie that page script can read.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li3": {
+    "src": "A sign-in form that says too much, and never slows down.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li4": {
+    "src": "A session that survives signing out.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li5": {
+    "src": "A sign-in that forwards you to any address.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li6": {
+    "src": "Access control.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li7": {
+    "src": "Checks that exist only on the screen.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li8": {
+    "src": "A save that another page can trigger.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li9": {
+    "src": "HTML and SQL built from the search box.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li10": {
+    "src": "A display name that becomes HTML for everyone else.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li11": {
+    "src": "Data and a key the screen hides.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.li12": {
+    "src": "An old library, and a crash that explains itself.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.p1": {
+    "src": "It leaves out single sign-on, token formats, request smuggling, and tricks for getting past a filter. Those use the same habit of reading the request, with more machinery than this notebook has. The last page, “Next steps,” names them and other topics.",
+    "reviewed": true
+  },
+  "start.what-this-version-covers.p2": {
+    "src": "Each lesson names a specific issue, and where it sits in the OWASP Top 10:2025. That list is how many teams group risks. It is not a test plan, and the category alone is not a diagnosis. Name the issue, and a CWE where it helps, such as CWE-79 for cross-site scripting. The course touches most of the list, but not all of it.",
+    "reviewed": true
+  },
+  "start.how-this-panel-works.heading": {
+    "src": "How this panel works",
+    "reviewed": true
+  },
+  "start.how-this-panel-works.p1": {
+    "src": "Hide the school when you want the notebook on its own, then bring it back from the yellow strip at the edge. Drag the right edge of this panel to make it wider. The count above is how many numbered lessons you have finished. At the end of the course are three reference pages that are not part of that count: a probe list, a list of tools, and next steps. Skim them when a lesson mentions them, or read them through once before you report. Most steps use the browser’s developer tools. The next lesson is the shape of a request and a response. The one after that is a short tour of those tools, if you have not used the Network tab before.",
+    "reviewed": true
+  },
+  "start.how-this-panel-works.p2": {
+    "src": "Each finding has the same shape: what the rule is, the bug, a “Try yourself” section with steps, why it matters, and false positives. The question box asks you to think before you read on. Open “Check your thinking” afterward, not before.",
+    "reviewed": true
+  },
+  "start.how-this-panel-works.p4": {
+    "src": "Most of the lesson is for reading. Sections with a green background and the heading “Try yourself” are steps to do in Field Notes, or on a product you are allowed to test. Early lessons use the same background for practice.",
+    "reviewed": true
+  },
+  "start.how-this-panel-works.p3": {
+    "src": "When Field Notes records a request, this panel can confirm it. Developer tools stay on your machine, so those steps are checkboxes. Nothing about your notes is uploaded.",
+    "reviewed": true
+  },
+  "action.open-field-notes": {
+    "src": "Open Field Notes",
+    "reviewed": true
+  },
+  "action.open-in-a-new-tab": {
+    "src": "Open in a new tab",
+    "reviewed": true
+  },
+  "start.part.start": {
+    "src": "I signed in and opened a note",
+    "reviewed": true
+  },
+  "http.title": {
+    "src": "HTTP basics",
+    "reviewed": true
+  },
+  "http.intro.p1": {
+    "src": "Field Notes is a web application. Your browser is the client. Field Notes is the server. They talk in HTTP. A click may send one request, several, or none. The page on screen is built from responses and from script. It is not always one response body. Headers are easy to miss, because the screen never draws them.",
+    "reviewed": true
+  },
+  "http.diagram.caption": {
+    "src": "You control the request. The server controls the response. A test changes the left side, then reads the right side.",
+    "reviewed": true
+  },
+  "http.diagram.label1": {
+    "src": "Client",
+    "reviewed": true
+  },
+  "http.diagram.label2": {
+    "src": "method and URL",
+    "reviewed": true
+  },
+  "http.diagram.label3": {
+    "src": "headers",
+    "reviewed": true
+  },
+  "http.diagram.label4": {
+    "src": "body",
+    "reviewed": true
+  },
+  "http.diagram.label5": {
+    "src": "Server",
+    "reviewed": true
+  },
+  "http.diagram.label6": {
+    "src": "status code",
+    "reviewed": true
+  },
+  "http.diagram.label7": {
+    "src": "headers",
+    "reviewed": true
+  },
+  "http.diagram.label8": {
+    "src": "body",
+    "reviewed": true
+  },
+  "lesson.question": {
+    "src": "Question.",
+    "reviewed": true
+  },
+  "http.intro.question1": {
+    "src": "Which half of that exchange can you change?",
+    "reviewed": true
+  },
+  "http.intro.answer1": {
+    "src": "<p>The request. The method, the URL, the headers, the cookies, and the body are the client’s, and the client is you. The status code, the response headers, and the response body are the server’s. You do not edit those. You send a different request and read what comes back. That is the habit the rest of this course practices.</p>",
+    "reviewed": true
+  },
+  "lesson.answer.summary": {
+    "src": "Check your thinking",
+    "reviewed": true
+  },
+  "http.one-sign-in-written.heading": {
+    "src": "One sign-in, written out",
+    "reviewed": true
+  },
+  "http.one-sign-in-written.p1": {
+    "src": "Signing in as Ada is a request with a body. The first line is the method, the URL, and the protocol version. HTTP/2 and HTTP/3 carry the same parts in a different wire format, and developer tools show them the same way. Each header is a name, a colon, and a value. A blank line ends the headers. The body is the line after it. The browser also sends headers you did not choose, such as which languages you accept. These are the ones this course keeps coming back to. <code>Host</code> is the Field Notes address, including the port at the top of this panel. It is usually <code>127.0.0.1:6901</code>.",
+    "reviewed": true
+  },
+  "http.one-sign-in-written.p2": {
+    "src": "A correct password comes back as a redirect. A real response has more headers than these. <code>302</code> is the status code. <code>Location</code> is where the browser goes next. <code>Set-Cookie</code> on <code>fn_session</code> is the new session. The page you land on is the response to a second request.",
+    "reviewed": true
+  },
+  "http.method-and-url.heading": {
+    "src": "Method and URL",
+    "reviewed": true
+  },
+  "http.method-and-url.p1": {
+    "src": "The method is the operation. The URL is the resource. Together they say what you are asking for.",
+    "reviewed": true
+  },
+  "http.method-and-url.p2": {
+    "src": "A link is a GET. Opening the notebook is <code>GET /</code>. A search is <code>GET /search?q=test</code>. The path is <code>/search</code>. The question mark starts the parameters, here a query named <code>q</code>. A GET usually has no body. The parameters ride in the URL.",
+    "reviewed": true
+  },
+  "http.method-and-url.p3": {
+    "src": "A form that changes something is usually a POST. Signing in is <code>POST /login</code>. Saving the profile is <code>POST /profile</code>. The parameters ride in the body.",
+    "reviewed": true
+  },
+  "http.method-and-url.p4": {
+    "src": "Other methods turn up on APIs. PUT replaces a resource. PATCH changes part of one. DELETE removes one. HEAD asks for the headers of a GET and no body. OPTIONS asks which methods the server claims to allow. That list can be incomplete, and a listed method can still be refused. The latest addition is QUERY, which is a GET, but with a body. You will mostly see GET and POST in this notebook. The method is still yours to change. The same URL, sent as a different method, is a different request.",
+    "reviewed": true
+  },
+  "http.headers.heading": {
+    "src": "Headers",
+    "reviewed": true
+  },
+  "http.headers.p1": {
+    "src": "Headers are metadata about the request or the response. They are not the page.",
+    "reviewed": true
+  },
+  "http.headers.p2": {
+    "src": "On the way in, <code>Cookie</code> is the session this notebook already gave you. <code>Content-Type</code> says what the body is (changing this on purpose might reveal 500s). The sign-in body is form fields, so the type is <code>application/x-www-form-urlencoded</code> (as Request header). Some products send a token in <code>Authorization</code> instead of a cookie. This notebook does not.",
+    "reviewed": true
+  },
+  "http.headers.p3": {
+    "src": "On the way out, <code>Set-Cookie</code> stores a session. <code>Content-Type</code> says whether the body is HTML, JSON, or something else. <code>Location</code> is the address a redirect names. <code>Cache-Control</code> tells the browser whether it may keep a copy. Field Notes sends <code>no-store</code>, so the browser does not keep one. Security headers are further instructions to the browser, such as which script may run. A later lesson reads the ones this notebook leaves out. <code>X-Powered-By</code> is already on ordinary responses. It names the product and the version, which is not recommended: a robot can match that version against lists of known problems. Each publicly known vulnerability gets an id in the CVE list (Common Vulnerabilities and Exposures), such as <code>CVE-2020-11022</code>, so everyone can refer to the same bug.",
+    "reviewed": true
+  },
+  "http.body.heading": {
+    "src": "Body",
+    "reviewed": true
+  },
+  "http.body.p1": {
+    "src": "The body is the data. A request has one when the client is sending something: form fields, JSON, or a file on a product that accepts uploads. The sign-in body is <code>username=ada&amp;password=ada</code>. Name, equals sign, value, and an ampersand between fields.",
+    "reviewed": true
+  },
+  "http.body.p2": {
+    "src": "A response almost always has a body. A page is HTML. <code>/api/notes</code> is JSON. The screen is a drawing of that body, and the body can hold more than the drawing shows.",
+    "reviewed": true
+  },
+  "http.status-code.heading": {
+    "src": "Status code",
+    "reviewed": true
+  },
+  "http.status-code.p1": {
+    "src": "The status code is how the server reports the outcome. In the HTTP/1.x text above, it is the number on the first line. Developer tools show that same number for later versions. The body may say the same thing in a sentence. The status alone does not prove that access was correctly denied, or that no data came back.",
+    "reviewed": true
+  },
+  "http.status-code.li1": {
+    "src": "<code>200</code> — OK. The body is the result. The home page, when Field Notes has it, is a 200.",
+    "reviewed": true
+  },
+  "http.status-code.li2": {
+    "src": "<code>302</code> — Found. Read <code>Location</code> and navigate there. A successful sign-in is a 302, and the browser then requests that address.",
+    "reviewed": true
+  },
+  "http.status-code.li3": {
+    "src": "<code>401</code> — Unauthorized. Not signed in, or the password was wrong.",
+    "reviewed": true
+  },
+  "http.status-code.li4": {
+    "src": "<code>403</code> — Forbidden. The server refused the request. That does not prove you are signed in. Here the staff page answers 403 to an ordinary member.",
+    "reviewed": true
+  },
+  "http.status-code.li5": {
+    "src": "<code>404</code> — Not Found. While you are signed in, a note id that does not exist, such as <code>/notes/9999</code>, is a 404.",
+    "reviewed": true
+  },
+  "http.status-code.li6": {
+    "src": "<code>500</code> — Internal Server Error. The server failed while handling the request. The body sometimes explains the failure. This is normally a bug, and sometimes also a vulnerability.",
+    "reviewed": true
+  },
+  "http.status-code.p2": {
+    "src": "There are more codes (search for 418!). These are the ones you will meet in this notebook.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.heading": {
+    "src": "What you can change",
+    "reviewed": true
+  },
+  "http.what-you-can-change.p1": {
+    "src": "Because the request is the client’s, a test is a change to it. Change one thing, send it, and read the status, the response headers, and the body.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.li1": {
+    "src": "Change a request header, or add one the page never set.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.li2": {
+    "src": "Change a cookie, or send someone else’s session.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.li3": {
+    "src": "Change a parameter. An id in the path, or a value after the question mark.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.li4": {
+    "src": "Change the body. A value, an extra field, or a longer one.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.li5": {
+    "src": "Change the method. The same URL as a POST, or as a GET.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.li6": {
+    "src": "Send the same request again. Later, or from another page.",
+    "reviewed": true
+  },
+  "http.what-you-can-change.p2": {
+    "src": "The next lesson is where those parts are in the browser, and how to send a request the page would not send. Every finding after that is one item from this list.",
+    "reviewed": true
+  },
+  "http.part.httpBasics": {
+    "src": "I can point to the method, the URL, a header, the body, and the status code",
+    "reviewed": true
+  },
+  "devtools.title": {
+    "src": "Your browser’s tools",
+    "reviewed": true
+  },
+  "devtools.intro.p1": {
+    "src": "Every lesson after this one asks you to read a request or change one. HTTP basics named the parts. Here is where you find them in the browser, and where you change them. The tour is for Chrome, Edge, and Trowser, with Firefox details where it differs. Ten minutes here saves confusion later.",
+    "reviewed": true
+  },
+  "devtools.intro.callout1.title": {
+    "src": "Field Notes is inside a frame on this page.",
+    "reviewed": true
+  },
+  "devtools.intro.callout1": {
+    "src": "Developer tools work on the whole tab, which is the school. For the Network tab that is fine: requests from the frame are listed too. For the Console and Elements it is a trap: they start in the school, not in Field Notes. The simplest fix is to use “Open in a new tab” below and do your developer-tools work there. Both tabs share one sign-in.",
+    "reviewed": true
+  },
+  "devtools.open-the-tools.heading": {
+    "src": "Open the tools",
+    "reviewed": true
+  },
+  "devtools.open-the-tools.p1": {
+    "src": "Press <kbd>F12</kbd>, or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (<kbd>Cmd</kbd>+<kbd>Option</kbd>+<kbd>I</kbd> on a Mac). You can also right-click anything and choose Inspect.",
+    "reviewed": true
+  },
+  "devtools.network-what-was-sent.heading": {
+    "src": "Network: what was sent and what came back",
+    "reviewed": true
+  },
+  "devtools.network-what-was-sent.li1": {
+    "src": "Choose the <strong>Network</strong> tab. Tick <strong>Keep log</strong> (Firefox: the gear, then Persist Logs). Without it, the list is cleared every time the page changes, and a sign-in that redirects disappears before you can read it.",
+    "reviewed": true
+  },
+  "devtools.network-what-was-sent.li2": {
+    "src": "Reload the page. Each row is one request. The first row of type <em>document</em> is the page itself. The rest are styles, scripts, and API calls the page made. The <strong>Doc</strong> and <strong>Fetch/XHR</strong> filters narrow the list.",
+    "reviewed": true
+  },
+  "devtools.network-what-was-sent.li3": {
+    "src": "Click a row. <strong>Headers</strong> shows the request and the response headers. Look for <em>Response Headers</em>: that is what the server said. <strong>Payload</strong> shows the form fields of a POST. <strong>Response</strong> shows the body exactly as it arrived, before the page drew it. <strong>Preview</strong> shows it formatted.",
+    "reviewed": true
+  },
+  "devtools.network-what-was-sent.li4": {
+    "src": "The status code is in the Status column. A sign-in is usually a <code>302</code> redirect. The cookie is set on that response, not on the page you land on.",
+    "reviewed": true
+  },
+  "devtools.elements-the-page-the.heading": {
+    "src": "Elements: the page the browser built",
+    "reviewed": true
+  },
+  "devtools.elements-the-page-the.p1": {
+    "src": "Elements shows the live page. That live page is the DOM (Document Object Model): the tree of elements the browser built from the HTML, which page script can read and change after the response arrived. Double-click an attribute to edit it, or right-click an element and choose Edit as HTML. To bypass front-end validation, you can remove a <code>maxlength</code>, unhide a field, or add a new input to a form. The server never sees this edit, only the request that results from it.",
+    "reviewed": true
+  },
+  "devtools.console-ask-the-page.heading": {
+    "src": "Console: ask the page a question",
+    "reviewed": true
+  },
+  "devtools.console-ask-the-page.p1": {
+    "src": "The Console runs JavaScript in the page. Try <code>document.title</code> or <code>document.cookie</code> (note the difference after login). The drop-down at the top of the Console, usually labelled <em>top</em>, chooses which frame you are talking to. In this school, pick <em>fieldnotes</em> there, or use Field Notes in its own tab.",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.heading": {
+    "src": "Sending a changed request",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.p1": {
+    "src": "Several lessons ask you to send a request the form would not send.",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.li1": {
+    "src": "<strong>Firefox:</strong> right-click the request in Network, choose <em>Edit and Resend</em>, change the body, and send.",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.li2": {
+    "src": "<strong>Chrome and Edge:</strong> right-click the request, choose <em>Copy</em> then <em>Copy as fetch</em>. Paste it into the Console of the Field Notes tab, change the text inside <code>\"body\": \"…\"</code>, and press Enter. Reload the page to see the effect.",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.li3": {
+    "src": "<strong>Any browser:</strong> edit the form in Elements and submit it normally.",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.li4": {
+    "src": "<strong>Trowser:</strong> Click the pen to the right of the address bar to open <em>HTTP Request Editor</em>. Change the contents and click <em>Send direct</em> for POST requests. In Script Console (Ctrl+0), click <em>Endpoints</em> to pick a request from the network history.",
+    "reviewed": true
+  },
+  "devtools.sending-a-changed-request.p2": {
+    "src": "Form bodies look like <code>displayName=Ada&amp;role=admin</code>: name, equals sign, value, and an ampersand between fields. Spaces become <code>+</code> or <code>%20</code>.",
+    "reviewed": true
+  },
+  "devtools.proxies.heading": {
+    "src": "Proxies",
+    "reviewed": true
+  },
+  "devtools.proxies.p1": {
+    "src": "A proxy such as Burp Suite or OWASP ZAP sits between the browser and the server, sees all the traffic, and can analyze it for vulnerabilities. You do not need one for this course, but you should install one later.",
+    "reviewed": true
+  },
+  "action.open-field-notes-here": {
+    "src": "Open Field Notes here",
+    "reviewed": true
+  },
+  "lesson.try-yourself.heading": {
+    "src": "Try yourself",
+    "reviewed": true
+  },
+  "devtools.part.devtools": {
+    "src": "I found the document’s response headers and a script’s response body",
+    "reviewed": true
+  },
+  "group.the-browser": {
+    "src": "The browser",
+    "reviewed": true
+  },
+  "headers.title": {
+    "src": "Instructions to the browser",
+    "reviewed": true
+  },
+  "headers.owasp.name": {
+    "src": "Missing security headers",
+    "reviewed": true
+  },
+  "headers.owasp.category": {
+    "src": "A02 Security Misconfiguration",
+    "reviewed": true
+  },
+  "headers.intro.p1": {
+    "src": "A lot of web security is the browser’s job, not the page’s. HTTPS is the clear example. The browser encrypts the connection to the server. Someone else on the network can see that you reached the site. They cannot read the pages, the passwords, or the cookies. Nothing in the page does that work. The browser also keeps one site from reading another site’s data, and it decides which cookies to send. The next lesson is about that decision.",
+    "reviewed": true
+  },
+  "headers.intro.p2": {
+    "src": "The server can add more rules in the response headers. The headers travel with it and say what script may run, who may put the page in a frame, whether the browser may guess a file type, and sometimes the name of the software.",
+    "reviewed": true
+  },
+  "headers.intro.p3": {
+    "src": "Content-Security-Policy can limit where script, styles, and frames may come from. A header that is present is not yet an effective policy: report-only does not block, and a wide directive such as <code>unsafe-inline</code> still lets script run. <code>frame-src</code> limits what this page may embed. <code>frame-ancestors</code>, or <code>X-Frame-Options</code>, is a different job: stop other sites embedding this page (clickjacking). <code>X-Content-Type-Options: nosniff</code> tells the browser not to guess a file type. <code>X-Powered-By</code> is an advertisement of the product and version.",
+    "reviewed": true
+  },
+  "headers.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "headers.the-bug.p1": {
+    "src": "Ordinary Field Notes responses omit the content security policy, the framing instruction, and <code>X-Content-Type-Options</code>. They send <code>X-Powered-By: FieldNotes/0.1</code>.",
+    "reviewed": true
+  },
+  "headers.the-bug.p2": {
+    "src": "The home page has a different version at <code>http://127.0.0.1:6901/fixed</code>. It looks the same. It sends an enforcing policy and refuses to be framed, which you can test with the buttons. Same tab will be blocked, which means the CSP header did what it is supposed to do. The comparison page fixes the headers only, and is only provided on start page.",
+    "reviewed": true
+  },
+  "action.open-the-comparison-page": {
+    "src": "Open comparison page (new tab)",
+    "reviewed": true
+  },
+  "action.open-the-comparison-page-same-tab": {
+    "src": "Open comparison page (same tab)",
+    "reviewed": true
+  },
+  "headers.diagram.caption": {
+    "src": "Ordinary responses advertise the product and omit the instructions. The comparison page sends the instructions and drops the advertisement. The page looks the same.",
+    "reviewed": true
+  },
+  "headers.diagram.label1": {
+    "src": "Field Notes",
+    "reviewed": true
+  },
+  "headers.diagram.label2": {
+    "src": "no CSP",
+    "reviewed": true
+  },
+  "headers.diagram.label3": {
+    "src": "no framing header",
+    "reviewed": true
+  },
+  "headers.diagram.label4": {
+    "src": "X-Powered-By set",
+    "reviewed": true
+  },
+  "headers.diagram.label5": {
+    "src": "Comparison page",
+    "reviewed": true
+  },
+  "headers.diagram.label6": {
+    "src": "CSP present",
+    "reviewed": true
+  },
+  "headers.diagram.label7": {
+    "src": "framing refused",
+    "reviewed": true
+  },
+  "headers.diagram.label8": {
+    "src": "version hidden",
+    "reviewed": true
+  },
+  "headers.the-bug.p3": {
+    "src": "The standard notebook beside this text is inside a frame. The missing framing instruction is what allows that.",
+    "reviewed": true
+  },
+  "headers.how-to-see-it.li1": {
+    "src": "Open Field Notes. In developer tools, select a document request in Network and read the response headers. Select a document from a navigation, not the stylesheet or the script.",
+    "reviewed": true
+  },
+  "headers.how-to-see-it.li2": {
+    "src": "Confirm there is no <code>Content-Security-Policy</code>, no <code>X-Frame-Options</code>, and no <code>X-Content-Type-Options</code>, and that <code>X-Powered-By</code> is present.",
+    "reviewed": true
+  },
+  "headers.how-to-see-it.li3": {
+    "src": "Open the comparison page (/fixed) and read that document’s headers.",
+    "reviewed": true
+  },
+  "headers.how-to-see-it.li4": {
+    "src": "Sign in and repeat the first look on a signed-in page. The gap is not limited to the page you see before sign-in.",
+    "reviewed": true
+  },
+  "headers.how-to-see-it.p1": {
+    "src": "You can do the first look while signed out. A proxy or OWASP ZAP will report the same gap if you point the scanner at the Field Notes address at the top of this panel. Now you know what this scanner output means.",
+    "reviewed": true
+  },
+  "headers.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "headers.why-it-matters.p1": {
+    "src": "Without a content security policy, a bug in the page is easier to turn into running script. Without a framing instruction, another site can embed the notebook and lay its own buttons over yours. The version header shortens the list of things to try. This notebook is plain HTTP on your machine, so there is no encrypted connection to look at. On a site that should be HTTPS only, also look for <code>Strict-Transport-Security</code>. If it is missing, a first visit or a downgrade to HTTP may still be possible. That depends on the browser and on any policy it already has, including a preloaded one. A missing header does not mean someone on the network can force HTTP.",
+    "reviewed": true
+  },
+  "headers.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "headers.false-positives.p1": {
+    "src": "Sometimes a scanner names one header and the application did the same job with another. Read the set, not a single line. A missing header before sign-in is not automatically weaker: the page, the action, and the attack decide that. Sign-in can be the sensitive step. Here the headers are missing both before and after sign-in.",
+    "reviewed": true
+  },
+  "headers.false-positives.question1": {
+    "src": "Which headers are instructions to the browser, and which header is an advertisement?",
+    "reviewed": true
+  },
+  "headers.false-positives.answer1": {
+    "src": "<p>Instructions: <code>Content-Security-Policy</code>, <code>X-Frame-Options</code> (or <code>frame-ancestors</code> inside the policy), and <code>X-Content-Type-Options</code>. Advertisement: <code>X-Powered-By</code>. It helps nobody but someone choosing which known bugs to try.</p>",
+    "reviewed": true
+  },
+  "headers.part.headers": {
+    "src": "I compared the document headers on both pages",
+    "reviewed": true
+  },
+  "cookies.title": {
+    "src": "The session cookie",
+    "reviewed": true
+  },
+  "cookies.owasp.name": {
+    "src": "Insecure session cookie flags",
+    "reviewed": true
+  },
+  "cookies.owasp.category": {
+    "src": "A02 Security Misconfiguration",
+    "reviewed": true
+  },
+  "cookies.owasp.also": {
+    "src": "A missing or weak SameSite flag is listed under A01 Broken Access Control, and session handling in general under A07 Authentication Failures",
+    "reviewed": true
+  },
+  "cookies.intro.p1": {
+    "src": "After a correct password, Field Notes remembers you with a cookie named <code>fn_session</code>. The browser stores it and attaches it to later requests. That value is the session. Whoever sends it is you, as far as the server is concerned. The password check on this notebook is ordinary. The cookie is the part to test.",
+    "reviewed": true
+  },
+  "cookies.diagram.caption": {
+    "src": "The session is a value the browser repeats. HttpOnly would stop page script from reading it. This cookie is not marked HttpOnly.",
+    "reviewed": true
+  },
+  "cookies.diagram.label1": {
+    "src": "Sign-in",
+    "reviewed": true
+  },
+  "cookies.diagram.label2": {
+    "src": "Set-Cookie",
+    "reviewed": true
+  },
+  "cookies.diagram.label3": {
+    "src": "fn_session only",
+    "reviewed": true
+  },
+  "cookies.diagram.label4": {
+    "src": "Later request",
+    "reviewed": true
+  },
+  "cookies.diagram.label5": {
+    "src": "Cookie: fn_session",
+    "reviewed": true
+  },
+  "cookies.diagram.label6": {
+    "src": "server trusts it",
+    "reviewed": true
+  },
+  "cookies.diagram.label7": {
+    "src": "Page script",
+    "reviewed": true
+  },
+  "cookies.diagram.label8": {
+    "src": "document.cookie",
+    "reviewed": true
+  },
+  "cookies.diagram.label9": {
+    "src": "can see the value",
+    "reviewed": true
+  },
+  "cookies.intro.question1": {
+    "src": "If script on the page can see the session, who else can?",
+    "reviewed": true
+  },
+  "cookies.intro.answer1": {
+    "src": "<p>Anyone whose script runs in the page: a third-party script the site includes, a browser extension, or script injected through a bug such as the search heading in a later lesson. That script can send the value to its own server, and whoever holds the value is signed in as you until the session ends.</p>",
+    "reviewed": true
+  },
+  "cookies.intro.p2": {
+    "src": "A cookie can carry three instructions. This session sends none of them. In DevTools, select Application tab and look at the cookies for the site.",
+    "reviewed": true
+  },
+  "cookies.intro.li1": {
+    "src": "<code>HttpOnly</code> stops page script from reading the cookie. The browser still sends it. Injected script can still make requests as you and read data the page can see. HttpOnly limits direct cookie theft. It does not fix XSS.",
+    "reviewed": true
+  },
+  "cookies.intro.li2": {
+    "src": "<code>Secure</code> stops the browser from sending the cookie over plain HTTP. A missing flag does not by itself send the cookie unencrypted. That takes an HTTP request to a matching host and path, and other controls such as HSTS also matter. This notebook is HTTP on your machine. Browsers make exceptions for loopback addresses, and those exceptions are not the same in every browser.",
+    "reviewed": true
+  },
+  "cookies.intro.li3": {
+    "src": "<code>SameSite</code> decides whether the cookie goes with a request another site started. <code>Strict</code> sends it only from this site. Explicit <code>Lax</code> also sends it on a top-level link or GET, not on a cross-site POST, fetch, image, or frame. This is the reason why GET requests never should perform an action, because it could be possible to do from another site. If the attribute is missing, look at the request: the browser and its settings decide. Chromium can still attach a cookie from the last two minutes to some top-level cross-site POSTs, so a missing attribute and explicit Lax are not always the same. A missing attribute does not mean the cookie goes out on every cross-site request.",
+    "reviewed": true
+  },
+  "cookies.intro.p3": {
+    "src": "<code>SameSite=None</code> tells the browser to send the cookie on requests other sites start, and it has to be paired with <code>Secure</code>. That is not automatically a vulnerability. Some sessions need it and use another CSRF control. The question is whether another site can cause unwanted actions, maybe even without the user noticing. <code>None</code> on a cookie not holding the session may not be a finding at all.",
+    "reviewed": true
+  },
+  "cookies.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "cookies.the-bug.p1": {
+    "src": "<code>fn_session</code> is set with <code>Path=/</code> and no other attributes. There is a second cookie, <code>fn_seen</code>, set with an explicit <code>SameSite=Lax</code>. It remembers that a browser has been here. It is not how Field Notes decides who you are.",
+    "reviewed": true
+  },
+  "cookies.how-to-see-it.li1": {
+    "src": "Sign out. Open the Network tab and tick Keep log (Firefox: Persist Logs), then sign in as Ada. Select the <code>login</code> request with method POST. It is a redirect, status 302. The page you land on is a different request. Its response is not the one that set the cookie.",
+    "reviewed": true
+  },
+  "cookies.how-to-see-it.li2": {
+    "src": "In DevTools, Application, read <code>Set-Cookie</code>. <code>fn_session</code> has no <code>HttpOnly</code>, no <code>Secure</code>, and no <code>SameSite</code>. <code>fn_seen</code> shows <code>SameSite=Lax</code>.",
+    "reviewed": true
+  },
+  "cookies.how-to-see-it.li3": {
+    "src": "Open Account and use “Show cookies this page can read.” <code>fn_session</code> appears. This can also be checked by executing <code>document.cookie</code> in the DevTools Console. Neither would be possible if <code>HttpOnly</code> was set.",
+    "reviewed": true
+  },
+  "cookies.how-to-see-it.li4": {
+    "src": "Open a second browser profile, or a private window. Each has its own cookie jar. Sign in as Ben. In the Application tab (Firefox: Storage), under Cookies, copy only the value of <code>fn_session</code>. In the first window, paste it over Ada’s <code>fn_session</code> value, then reload. You are Ben. Copying <code>fn_seen</code> changes nothing. Sign in again when you want Ada back.",
+    "reviewed": true
+  },
+  "cookies.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "cookies.why-it-matters.p1": {
+    "src": "The search lesson shows a way for script to run in this notebook. A session that script can read can become a stolen sign-in. HttpOnly would limit that theft, not the script. A missing <code>Secure</code> flag matters when an HTTP request to a matching host would carry the cookie. <code>SameSite</code> is one control when another page tries to act as the signed-in person. <code>None</code> matters when that cookie is what authenticates the action and nothing else stops it.",
+    "reviewed": true
+  },
+  "cookies.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "cookies.false-positives.p1": {
+    "src": "Name the cookie and what it is for. A report that only says “the cookies” is not finished. <code>fn_seen</code> is not a credential. <code>SameSite=None</code> is not a finding by itself. A session may need it, and a preference cookie may not matter. Show an unwanted action, or a requirement the product missed.",
+    "reviewed": true
+  },
+  "action.open-sign-in": {
+    "src": "Open sign-in",
+    "reviewed": true
+  },
+  "action.open-account": {
+    "src": "Open account",
+    "reviewed": true
+  },
+  "cookies.part.cookieHeader": {
+    "src": "I read Set-Cookie and the session flags are missing",
+    "reviewed": true
+  },
+  "cookies.part.cookieScript": {
+    "src": "Page script could read fn_session",
+    "reviewed": true
+  },
+  "group.signing-in": {
+    "src": "Signing in",
+    "reviewed": true
+  },
+  "signin.title": {
+    "src": "What the sign-in tells you",
+    "reviewed": true
+  },
+  "signin.owasp.name": {
+    "src": "User enumeration and no brute-force protection",
+    "reviewed": true
+  },
+  "signin.owasp.category": {
+    "src": "A07 Authentication Failures",
+    "reviewed": true
+  },
+  "signin.intro.p1": {
+    "src": "A sign-in form has one job: let the right person in. Everything else it does is a gift to someone guessing. Two things to test on every sign-in form are what it says when you fail, and what it does when you fail many times.",
+    "reviewed": true
+  },
+  "signin.diagram.caption": {
+    "src": "Two failures, two answers. The difference tells a stranger which usernames are real.",
+    "reviewed": true
+  },
+  "signin.diagram.label1": {
+    "src": "debbie / guess",
+    "reviewed": true
+  },
+  "signin.diagram.label2": {
+    "src": "401",
+    "reviewed": true
+  },
+  "signin.diagram.label3": {
+    "src": "no account with",
+    "reviewed": true
+  },
+  "signin.diagram.label4": {
+    "src": "that username",
+    "reviewed": true
+  },
+  "signin.diagram.label5": {
+    "src": "ada / guess",
+    "reviewed": true
+  },
+  "signin.diagram.label6": {
+    "src": "401",
+    "reviewed": true
+  },
+  "signin.diagram.label7": {
+    "src": "wrong password",
+    "reviewed": true
+  },
+  "signin.intro.question1": {
+    "src": "Someone has a list of a thousand email addresses and no passwords. What would they like the sign-in form to tell them?",
+    "reviewed": true
+  },
+  "signin.intro.answer1": {
+    "src": "<p>Which of those addresses have an account. That shortens the list to people worth attacking, and the answer can be private in itself: an account at a clinic, a dating site, or a union. If the form also never slows down, they can then try common passwords against just those names.</p>",
+    "reviewed": true
+  },
+  "signin.the-bugs.heading": {
+    "src": "The bugs",
+    "reviewed": true
+  },
+  "signin.the-bugs.p1": {
+    "src": "Field Notes answers a failed sign-in in two different ways. A username that does not exist gets “There is no account with that username.” A real username with the wrong password gets “Wrong password.” Anyone can use that difference to find out who has an account. This is usually called <strong>user enumeration</strong>.",
+    "reviewed": true
+  },
+  "signin.the-bugs.p2": {
+    "src": "In this notebook the form accepts as many guesses as you send. There is no delay, no lockout, and no captcha.",
+    "reviewed": true
+  },
+  "signin.how-to-see-it.li1": {
+    "src": "Sign out. Sign in as <code>debbie</code> with any password. Read the message.",
+    "reviewed": true
+  },
+  "signin.how-to-see-it.li2": {
+    "src": "Sign in as <code>ada</code> with a wrong password. Read the message. The two different messages are the finding. Compare the status code and the size of the two responses in Network too. Here both are 401, so only the text differs. On other products, compare the response time across several similar attempts. One slow reply can be the network, a cache, or a heavier password check.",
+    "reviewed": true
+  },
+  "signin.how-to-see-it.li3": {
+    "src": "Send a wrong password for <code>ada</code> at least five times. Each failure is a 401 and the form comes back.",
+    "reviewed": true
+  },
+  "signin.how-to-see-it.li4": {
+    "src": "Then send the right password. It works immediately. Those five failures did not block a correct password.",
+    "reviewed": true
+  },
+  "signin.how-to-see-it.p1": {
+    "src": "Here, five failures are enough to finish the exercise. On another product, report what you saw within the agreed limits: spacing, count, response time, any challenge, and a <code>429</code> or <code>Retry-After</code> if one appears. That does not prove there is no protection. Ask how the limit is meant to work.",
+    "reviewed": true
+  },
+  "signin.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "signin.why-it-matters.p1": {
+    "src": "Enumeration turns “guess a username and a password” into “guess a password.” No limit turns “guess a password” into “try the ten thousand most common ones” (a tool such as <code>ffuf</code> does this). Together they are how ordinary accounts are taken over. The same questions apply to password reset and registration: “we sent you an email” and “that email is not registered” enumerate just as well.",
+    "reviewed": true
+  },
+  "signin.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "signin.false-positives.p1": {
+    "src": "Some products keep “no such account” because it helps real people. Report it and let them choose. A limit may count only wrong passwords, allow more than five, or reset after a while. It may apply per account, address, device, or risk. A shared address makes an address limit hit sooner for other people on it. A correct password still working does not prove guessing is unlimited. Lockout has its own problem: anyone can lock a known user out on purpose.",
+    "reviewed": true
+  },
+  "signin.part.enumeration": {
+    "src": "Failed sign-ins for a real and an unknown username were compared",
+    "reviewed": true
+  },
+  "signin.part.rate": {
+    "src": "Five failures did not stop a later sign-in",
+    "reviewed": true
+  },
+  "logout.title": {
+    "src": "A session that outlives sign-out",
+    "reviewed": true
+  },
+  "logout.owasp.name": {
+    "src": "Session not invalidated on logout",
+    "reviewed": true
+  },
+  "logout.owasp.category": {
+    "src": "A07 Authentication Failures",
+    "reviewed": true
+  },
+  "logout.intro.p1": {
+    "src": "A session cookie is a claim ticket. The server keeps the list of valid tickets. Signing out should cross the ticket off that list, so the value is worthless even to someone who copied it. Deleting the cookie in the browser only hides the ticket from this one browser.",
+    "reviewed": true
+  },
+  "logout.diagram.caption": {
+    "src": "Signing out told the browser to forget the cookie. The server kept the session, so the same value still opens the notebook.",
+    "reviewed": true
+  },
+  "logout.diagram.label1": {
+    "src": "Sign out",
+    "reviewed": true
+  },
+  "logout.diagram.label2": {
+    "src": "browser drops",
+    "reviewed": true
+  },
+  "logout.diagram.label3": {
+    "src": "fn_session",
+    "reviewed": true
+  },
+  "logout.diagram.label4": {
+    "src": "Server",
+    "reviewed": true
+  },
+  "logout.diagram.label5": {
+    "src": "session still",
+    "reviewed": true
+  },
+  "logout.diagram.label6": {
+    "src": "in its list",
+    "reviewed": true
+  },
+  "logout.diagram.label7": {
+    "src": "Old value",
+    "reviewed": true
+  },
+  "logout.diagram.label8": {
+    "src": "sent again",
+    "reviewed": true
+  },
+  "logout.diagram.label9": {
+    "src": "Ada is back",
+    "reviewed": true
+  },
+  "logout.intro.question1": {
+    "src": "Ada signs out on a shared computer at the rehearsal space. Someone had already copied her cookie value. What should that value be worth now?",
+    "reviewed": true
+  },
+  "logout.intro.answer1": {
+    "src": "<p>Nothing. After sign-out the server should reject it. If the value still works, sign-out only protects Ada from the next person who uses this browser. It does not protect her from someone who already copied the cookie from a log, a screenshot, a proxy, or a script.</p>",
+    "reviewed": true
+  },
+  "logout.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "logout.the-bug.p1": {
+    "src": "Field Notes answers <code>POST /logout</code> with <code>Set-Cookie: fn_session=; Max-Age=0</code>. The browser obeys and forgets the cookie. The server keeps the session in its list. Anyone who sends the old value is signed in as Ada again.",
+    "reviewed": true
+  },
+  "logout.how-to-see-it.li1": {
+    "src": "Sign in as Ada. In the Field Notes tab, open the Console and run <code>document.cookie</code>. Copy the value after <code>fn_session=</code>. In a real product you can also read it from the Cookie header of any request in Network.",
+    "reviewed": true
+  },
+  "logout.how-to-see-it.li2": {
+    "src": "Sign out. In Network, open the <code>POST /logout</code> response and read its <code>Set-Cookie</code>. That header is the only part of sign-out you can see.",
+    "reviewed": true
+  },
+  "logout.how-to-see-it.li3": {
+    "src": "Reload. Field Notes shows you as signed out. In the Console, put the old value back: <code>document.cookie = \"fn_session=PASTE-THE-VALUE; path=/\"</code>",
+    "reviewed": true
+  },
+  "logout.how-to-see-it.li4": {
+    "src": "Reload again. Ada’s notes are back, without a password. The server accepted a session she had ended.",
+    "reviewed": true
+  },
+  "logout.how-to-see-it.p1": {
+    "src": "Reading the value with <code>document.cookie</code> works here only because the cookie is not HttpOnly. That was the finding in the cookie lesson. When a cookie is HttpOnly, copy the value from the Cookie header of a request in Network, or from the Application tab, where you can also paste it back. Or use Copy as cURL on a request from before sign-out and run it again afterwards. The cURL command carries the old Cookie header with it.",
+    "reviewed": true
+  },
+  "logout.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "logout.why-it-matters.p1": {
+    "src": "Session values leak. They show up in proxy logs, shared screenshots, support tickets, and browser extensions. They also leak through bugs such as the script injection later in this course. Sign-out, a password change, and “sign out everywhere” are how a person takes the account back. If the server never ends the session, none of those help. Test each one the same way: copy the value, perform the action, send the value again. Also ask how long an idle session lives. A session that never times out stays useful for anyone who copied the value.",
+    "reviewed": true
+  },
+  "logout.why-it-matters.p2": {
+    "src": "A related check is the start of the session. The value should be new every time someone signs in, and again when their rights change. If the server keeps a value it handed out before sign-in, an attacker who planted that value in the victim’s browser shares the session once the victim signs in. This is called session fixation. Field Notes passes this one: it sets <code>fn_session</code> only at sign-in, with a new random value each time. Sign in twice and compare the values to see it.",
+    "reviewed": true
+  },
+  "logout.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "logout.false-positives.p1": {
+    "src": "Some products use self-contained tokens that cannot be revoked until they expire. That is a design choice with a known cost. Ask how long the token lives, and whether there is a deny list. A session that stops working a few seconds later, after a cache expires, is a weaker finding. It is not the same as a session that never ends.",
+    "reviewed": true
+  },
+  "action.open-adas-notes": {
+    "src": "Open Ada’s notes",
+    "reviewed": true
+  },
+  "logout.part.logoutReuse": {
+    "src": "A session was accepted again after its owner signed out",
+    "reviewed": true
+  },
+  "redirect.title": {
+    "src": "A sign-in that sends you anywhere",
+    "reviewed": true
+  },
+  "redirect.owasp.name": {
+    "src": "Open redirect",
+    "reviewed": true
+  },
+  "redirect.owasp.category": {
+    "src": "A01 Broken Access Control",
+    "reviewed": true
+  },
+  "redirect.owasp.also": {
+    "src": "Open redirect is listed there as CWE-601",
+    "reviewed": true
+  },
+  "redirect.intro.p1": {
+    "src": "When you open a page that needs a sign-in, many web sites remember where you were going. After signing in it sends you there. The address is usually carried in a parameter such as <code>next</code>, <code>returnUrl</code>, <code>redirect</code>, or <code>continue</code>. The parameter comes from the request, so anyone can write it. The server has to check that the address is one of its own pages before it sends the browser there.",
+    "reviewed": true
+  },
+  "redirect.diagram.caption": {
+    "src": "The link starts with the real Field Notes address, so it looks safe. After sign-in, Field Notes forwards the browser to whatever next says.",
+    "reviewed": true
+  },
+  "redirect.diagram.label1": {
+    "src": "The link",
+    "reviewed": true
+  },
+  "redirect.diagram.label2": {
+    "src": "Field Notes /login",
+    "reviewed": true
+  },
+  "redirect.diagram.label3": {
+    "src": "next=other site",
+    "reviewed": true
+  },
+  "redirect.diagram.label4": {
+    "src": "Sign-in",
+    "reviewed": true
+  },
+  "redirect.diagram.label5": {
+    "src": "real password",
+    "reviewed": true
+  },
+  "redirect.diagram.label6": {
+    "src": "real page",
+    "reviewed": true
+  },
+  "redirect.diagram.label7": {
+    "src": "302 Location",
+    "reviewed": true
+  },
+  "redirect.diagram.label8": {
+    "src": "the other site",
+    "reviewed": true
+  },
+  "redirect.diagram.label9": {
+    "src": "looks like a step",
+    "reviewed": true
+  },
+  "redirect.intro.question1": {
+    "src": "Someone sends Ada a link. It starts with the real Field Notes address, and she signs in on the real Field Notes page. Where does she end up, and what might that page ask her for?",
+    "reviewed": true
+  },
+  "redirect.intro.answer1": {
+    "src": "<p>Wherever <code>next</code> says. If that is a copy of Field Notes on another domain, saying “Your session expired, please sign in again,” many people type the password a second time. Every check she was taught to do passed: the link and the sign-in page were real. The redirect lends the trusted address to someone else’s page.</p>",
+    "reviewed": true
+  },
+  "redirect.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "redirect.the-bug.p1": {
+    "src": "Open a page that needs sign-in while you are signed out, and Field Notes sends you to <code>/login?next=…</code> with the page you wanted. The sign-in form carries <code>next</code> in a hidden field. After a correct password, Field Notes answers <code>302</code> with <code>Location</code> set to that value, whatever it is. If you are already signed in, <code>/login?next=…</code> forwards you at once. Nothing checks that the address belongs to Field Notes.",
+    "reviewed": true
+  },
+  "redirect.how-to-see-it.li1": {
+    "src": "Sign out. With Network open, open Ada’s note 1 with the button below. You land on the sign-in page, and in network history you can see that the login path ends with <code>?next=%2Fnotes%2F1</code>. That is the slash-encoded path to the note.",
+    "reviewed": true
+  },
+  "redirect.how-to-see-it.li2": {
+    "src": "Sign in as Ada. Select the POST <code>login</code> request. The Payload has a <code>next</code> field, and the response is <code>302</code> with request header <code>Location: /notes/1</code>. That is the feature working.",
+    "reviewed": true
+  },
+  "redirect.how-to-see-it.li3": {
+    "src": "Now give it another site. Use “Open the redirect” below. It opens <code>/login?next=https://example.com</code> in a new tab. Because you are signed in, Field Notes forwards you straight to example.com. In Network, the <code>login</code> request is a 302 and its <code>Location</code> names the other site. That header is the finding, even if the other site does not load on your network.",
+    "reviewed": true
+  },
+  "redirect.how-to-see-it.li4": {
+    "src": "Sign out and use the same button. Sign in on the real Field Notes form, and you end up on example.com. That is the path a victim would take. Inside Field Notes you may see the sign-in sent twice. The page first tries to load the next page in the background, and when the other site refuses, it submits the form the ordinary way.",
+    "reviewed": true
+  },
+  "redirect.how-to-see-it.p1": {
+    "src": "On a product you test, look for the parameter in the address bar after you are sent to sign-in, and in sign-out, language, and “back” links. Try a full address on another site, then the forms a weak filter often misses: <code>//example.com</code> (no scheme, still another site), <code>https:example.com</code>, and <code>/\\example.com</code>. If the value lands in a link or in script rather than in the <code>Location</code> header, <code>javascript:alert(1)</code> is a probe. It runs only when the sink, the quoting, the browser, the content security policy, and any required click line up.",
+    "reviewed": true
+  },
+  "action.open-note-1": {
+    "src": "Open note 1",
+    "reviewed": true
+  },
+  "action.open-the-redirect": {
+    "src": "Open the redirect",
+    "reviewed": true
+  },
+  "redirect.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "redirect.why-it-matters.p1": {
+    "src": "Open redirects are mostly used for phishing, because the first part of the link is genuine. They are also a step in bigger chains. A sign-in system that sends a token to the <code>next</code> address hands the token to the other site, and a server that only fetches “its own” URLs can be walked off the site through a redirect. Prefer an id that maps to known pages, or the framework’s safe-redirect helper. If you check the URL yourself, parse it the way the browser will and confirm the origin. A leading slash is not enough.",
+    "reviewed": true
+  },
+  "redirect.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "redirect.false-positives.p1": {
+    "src": "Some products redirect to a fixed list of partner sites on purpose. That is fine if you cannot add your own. A redirect that only works for your own session, and only to a path on the same site, is not a finding. A parameter that is ignored is not either. Read the <code>Location</code> header before you report. Scanners often flag the parameter name alone.",
+    "reviewed": true
+  },
+  "redirect.part.openRedirect": {
+    "src": "After sign-in, Field Notes sent someone to another site",
+    "reviewed": true
+  },
+  "group.who-is-allowed": {
+    "src": "Who is allowed",
+    "reviewed": true
+  },
+  "access.title": {
+    "src": "A number is not a permission",
+    "reviewed": true
+  },
+  "access.owasp.name": {
+    "src": "IDOR / BOLA",
+    "reviewed": true
+  },
+  "access.owasp.category": {
+    "src": "A01 Broken Access Control",
+    "reviewed": true
+  },
+  "access.intro.p1": {
+    "src": "Signing in answers “who is this?” Opening a note needs a second answer: “may this person have this object?” The server has to ask that on every request, using the identity from the session and the rule for the object. The address is a request. A hidden button is a picture of a request. The rule is the comparison.",
+    "reviewed": true
+  },
+  "access.diagram.caption": {
+    "src": "Signing in names the person. Opening a note is a second action. Field Notes makes the first and skips the second.",
+    "reviewed": true
+  },
+  "access.diagram.label1": {
+    "src": "1. The cookie",
+    "reviewed": true
+  },
+  "access.diagram.label2": {
+    "src": "fn_session maps to Ada",
+    "reviewed": true
+  },
+  "access.diagram.label3": {
+    "src": "2. The address",
+    "reviewed": true
+  },
+  "access.diagram.label4": {
+    "src": "GET /notes/2 loads the note Ben wrote",
+    "reviewed": true
+  },
+  "access.diagram.label5": {
+    "src": "3. The comparison that should happen",
+    "reviewed": true
+  },
+  "access.diagram.label6": {
+    "src": "Ada is not the owner. The note is returned anyway.",
+    "reviewed": true
+  },
+  "access.intro.question1": {
+    "src": "The server answered. What did it fail to compare?",
+    "reviewed": true
+  },
+  "access.intro.answer1": {
+    "src": "<p>The owner of the note (Ben) with the person in the session (Ada). It checked that someone was signed in, which is authentication. It never checked whether that person may have this object, which is authorization.</p>",
+    "reviewed": true
+  },
+  "access.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "access.the-bug.p1": {
+    "src": "The home page asks for the signed-in person’s notes, so Ada sees notes 1 and 3. The page for one note loads that id and returns it. It never compares the owner with the session. Any signed-in person who requests <code>/notes/2</code> receives Ben’s draft. <code>GET /api/notes/2</code> does the same. Ben can open Ada’s notes by id as well. The word Private is only text stored on the row. The server does not enforce it.",
+    "reviewed": true
+  },
+  "access.how-to-see-it.li1": {
+    "src": "This section requires that you use the \"app only\" (default http://127.0.0.1:6901/) Sign in as Ben and open note 2. This is the owner’s view. Sign out.",
+    "reviewed": true
+  },
+  "access.how-to-see-it.li2": {
+    "src": "Sign in as Ada. Her list does not contain that note. Change the address to <code>/notes/2</code>.",
+    "reviewed": true
+  },
+  "access.how-to-see-it.li3": {
+    "src": "The response is 200 and the body is Ben’s draft: “I haven’t told Ada I’m leaving the band.” In Network the request is a normal GET with Ada’s cookie. The request does not carry a permission. The server never checked ownership.",
+    "reviewed": true
+  },
+  "access.how-to-see-it.li4": {
+    "src": "Optional, and closer to a real test. Use two separate browsers or one incognito window, Ben in one and Ada in the other. Copy the address of note 2 from Ben’s window into Ada’s. You use the real address instead of typing the id.",
+    "reviewed": true
+  },
+  "access.how-to-see-it.p1": {
+    "src": "On a product you were asked to test, repeat this for every id you can see, including ids that appear only in an API response. POST, PUT, PATCH, and DELETE are the same question with a body: send them with the other person’s session in a second browser.",
+    "reviewed": true
+  },
+  "access.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "access.why-it-matters.p1": {
+    "src": "This is broken access control, number one on the OWASP Top 10. When the object is picked by an id in the request, it is often called IDOR (insecure direct object reference) or BOLA (broken object level authorization). The draft is a resignation Ben has not shared. The same mistake on a real system exposes other people’s invoices, messages, or staff actions. The interface often looks fine, because the interface never offers the button.",
+    "reviewed": true
+  },
+  "access.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "access.false-positives.p1": {
+    "src": "Plenty of data is meant for every signed-in person, or for anyone. If the product calls the note shared, seeing it is expected. Here the note is marked private, it is absent from Ada’s list, and her session can still read it.",
+    "reviewed": true
+  },
+  "action.open-note-2": {
+    "src": "Open note 2",
+    "reviewed": true
+  },
+  "action.open-the-note-api": {
+    "src": "Open the note API",
+    "reviewed": true
+  },
+  "access.part.idor": {
+    "src": "A signed-in person opened someone else’s note",
+    "reviewed": true
+  },
+  "client.title": {
+    "src": "The screen is not the server",
+    "reviewed": true
+  },
+  "client.owasp.name": {
+    "src": "Client-side validation bypass and mass assignment",
+    "reviewed": true
+  },
+  "client.owasp.category": {
+    "src": "A01 Broken Access Control",
+    "reviewed": true
+  },
+  "client.owasp.also": {
+    "src": "Checks done only in the browser are also listed under A06 Insecure Design, and accepting extra fields (mass assignment) under A08 Software or Data Integrity Failures",
+    "reviewed": true
+  },
+  "client.intro.p1": {
+    "src": "The browser can help someone fill in a form. The rule has to live where the request is accepted. Anyone can edit the page, or skip the page and send the request.",
+    "reviewed": true
+  },
+  "client.diagram.caption": {
+    "src": "The form describes a small, fixed request. The request that arrives can be larger and can carry fields the form never showed.",
+    "reviewed": true
+  },
+  "client.diagram.label1": {
+    "src": "The form",
+    "reviewed": true
+  },
+  "client.diagram.label2": {
+    "src": "maxlength 20",
+    "reviewed": true
+  },
+  "client.diagram.label3": {
+    "src": "name only",
+    "reviewed": true
+  },
+  "client.diagram.label4": {
+    "src": "The request",
+    "reviewed": true
+  },
+  "client.diagram.label5": {
+    "src": "40 characters",
+    "reviewed": true
+  },
+  "client.diagram.label6": {
+    "src": "role=admin",
+    "reviewed": true
+  },
+  "client.diagram.label7": {
+    "src": "The server",
+    "reviewed": true
+  },
+  "client.diagram.label8": {
+    "src": "stores the name",
+    "reviewed": true
+  },
+  "client.diagram.label9": {
+    "src": "stores the role",
+    "reviewed": true
+  },
+  "client.intro.question1": {
+    "src": "Which of the two results changes what a person is allowed to do?",
+    "reviewed": true
+  },
+  "client.intro.answer1": {
+    "src": "<p>The role. A long name is untidy and may break a layout. <code>role=admin</code> gives an ordinary account the staff console, with every user’s email address. Same mistake, very different severity.</p>",
+    "reviewed": true
+  },
+  "client.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "client.the-bug.p1": {
+    "src": "The display name field says it allows 20 characters. That limit is an attribute on the input. The server stores the string it receives. The same save also accepts a <code>role</code> field the form never shows. The value <code>admin</code> makes the notebook treat the account as staff, and a Staff link appears in the bar.",
+    "reviewed": true
+  },
+  "client.how-to-see-it.li1": {
+    "src": "Sign in as Ada and open Profile. Try to type a display name longer than 20 characters. The field stops you. That stop is the browser.",
+    "reviewed": true
+  },
+  "client.how-to-see-it.li2": {
+    "src": "Remove the limit and send a longer name. In Elements, delete <code>maxlength</code> on the input and save. Or save once normally, then resend <code>POST /profile</code> with a longer <code>displayName</code> in the body, as shown in “Your browser’s tools.” The profile page shows the long name. The name in the corner may end in an ellipsis so the bar does not grow. Read the profile text, not the corner.",
+    "reviewed": true
+  },
+  "client.how-to-see-it.li3": {
+    "src": "Send a role. How would you guess the field name? Here the page itself says “Role: member”, and real APIs often return such fields in JSON. Right-click the name edit box and select <code>Inspect</code>. Right-click the code in Elements, select <code>Edit as HTML</code>, and add <code>&lt;input name=\"role\" value=\"admin\"&gt;</code> inside the form. A role appears on the page and if you save the form, a Staff link appears in the bar. Open it. This can also be done by tampering the request and add <code>&amp;role=admin</code> to the POST body.",
+    "reviewed": true
+  },
+  "client.how-to-see-it.p1": {
+    "src": "Before you send the role, try the staff page directly as an ordinary member. Copy its address from an admin session, or guess it from the link. Here <code>/admin</code> answers 403, so that check works. The weakness is the save that lets you become an admin. On a product you test, always try admin addresses and admin API calls with an ordinary account. A hidden link is not a check.",
+    "reviewed": true
+  },
+  "client.how-to-see-it.p2": {
+    "src": "The long name affects the signed-in layout. The role lets that account open a list of everyone else, including email addresses. Same kind of mistake, different severity. Write them up separately if you report them.",
+    "reviewed": true
+  },
+  "action.open-profile": {
+    "src": "Open profile",
+    "reviewed": true
+  },
+  "client.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "client.why-it-matters.p1": {
+    "src": "Front-end validation is a convenience. Request tampering is how you test the rule you were shown. Extra fields are the same family as a missing authorization check: the server trusted the shape of the form. People often call the extra-field version mass assignment.",
+    "reviewed": true
+  },
+  "client.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "client.false-positives.p1": {
+    "src": "If the only effect is that you made your own screen awkward, say so. If the extra field changes what an account is allowed to do, that is the finding to lead with.",
+    "reviewed": true
+  },
+  "client.part.clientLength": {
+    "src": "A display name longer than 20 characters was saved",
+    "reviewed": true
+  },
+  "client.part.clientRole": {
+    "src": "An account role was changed to admin",
+    "reviewed": true
+  },
+  "csrf.title": {
+    "src": "A request the form did not send",
+    "reviewed": true
+  },
+  "csrf.owasp.name": {
+    "src": "CSRF",
+    "reviewed": true
+  },
+  "csrf.owasp.category": {
+    "src": "A01 Broken Access Control",
+    "reviewed": true
+  },
+  "csrf.owasp.also": {
+    "src": "Cross-site request forgery is listed there as CWE-352",
+    "reviewed": true
+  },
+  "csrf.intro.p1": {
+    "src": "Saving the display name changes state. The only secret in that request is the session cookie, and the browser attaches the cookie by itself. The save is missing a second secret. The Field Notes form would know it, and another page would not. That secret is usually called a CSRF token. A custom header that a plain form cannot set does the same job. This save has neither.",
+    "reviewed": true
+  },
+  "csrf.diagram.caption": {
+    "src": "The school page and Field Notes are different origins and the same site. The browser still attaches the session, and the save has no second secret.",
+    "reviewed": true
+  },
+  "csrf.diagram.label1": {
+    "src": "School page",
+    "reviewed": true
+  },
+  "csrf.diagram.label2": {
+    "src": "form POST",
+    "reviewed": true
+  },
+  "csrf.diagram.label3": {
+    "src": "a new name",
+    "reviewed": true
+  },
+  "csrf.diagram.label4": {
+    "src": "Browser",
+    "reviewed": true
+  },
+  "csrf.diagram.label5": {
+    "src": "adds Cookie",
+    "reviewed": true
+  },
+  "csrf.diagram.label6": {
+    "src": "fn_session",
+    "reviewed": true
+  },
+  "csrf.diagram.label7": {
+    "src": "Field Notes",
+    "reviewed": true
+  },
+  "csrf.diagram.label8": {
+    "src": "cookie is enough",
+    "reviewed": true
+  },
+  "csrf.diagram.label9": {
+    "src": "name is saved",
+    "reviewed": true
+  },
+  "csrf.intro.question1": {
+    "src": "Besides the cookie, what did the server require before it saved the name?",
+    "reviewed": true
+  },
+  "csrf.intro.answer1": {
+    "src": "<p>Nothing. No token in the form, no custom header, no current password. The cookie is attached by the browser automatically, so any page that can make the browser send this request can save a name.</p>",
+    "reviewed": true
+  },
+  "csrf.same-site-different-origin.heading": {
+    "src": "Same site, different origin",
+    "reviewed": true
+  },
+  "csrf.same-site-different-origin.p1": {
+    "src": "This school and Field Notes use different ports, so they are different origins. They are the same site. A site is the scheme and the registrable domain, for example <code>https://example.com</code>, so <code>app.example.com</code> and <code>www.example.com</code> are the same site. The port is not part of the site. For an address like <code>127.0.0.1</code>, the site is the address itself. A <code>SameSite=Lax</code> cookie is still sent from this panel to Field Notes. If this browser treats a missing attribute as Lax, that cookie is sent too. Look at the request.",
+    "reviewed": true
+  },
+  "csrf.same-site-different-origin.p2": {
+    "src": "A form on a completely different site is often blocked by that default. A missing token is a reason to investigate, not proof of CSRF. Check what else the server requires. Show whether a page you control can cause an unwanted action with the victim’s session. If another control stops it, describe that control. “From an arbitrary website” is a separate claim. Send that request, and write down whether the cookie went with it.",
+    "reviewed": true
+  },
+  "csrf.how-to-see-it.li1": {
+    "src": "Sign in as Ada in the notebook.",
+    "reviewed": true
+  },
+  "csrf.how-to-see-it.li2": {
+    "src": "Use the button below. It is an ordinary form on this school page. It posts a new display name to Field Notes. The notebook should show “From the school page” without you using its form. This proves CSRF from another origin on the same site, not that the attack works from an arbitrary website.",
+    "reviewed": true
+  },
+  "csrf.how-to-see-it.li3": {
+    "src": "On a product you were asked to test, you would instead look at the request: save the profile once so <code>POST /profile</code> appears in Network, open its Payload, and notice that the only fields are the ones you typed. Nothing in the body or headers is a value another page could not know. For contrast, save the player card form on the same page. Its request carries a hidden <code>csrf</code> field, and a save without the right value is refused. That is what the name form is missing. The button exists here for your convenience on this school.",
+    "reviewed": true
+  },
+  "csrf.how-to-see-it.button1": {
+    "src": "Save a name from this school page",
+    "reviewed": true
+  },
+  "csrf.how-to-see-it.p1": {
+    "src": "If the notebook shows the sign-in page instead of the new name, the browser did not attach the session cookie. Record that too: this test did not demonstrate CSRF exploitability.",
+    "reviewed": true
+  },
+  "csrf.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "csrf.why-it-matters.p1": {
+    "src": "If a signed-in person visits a page that sends this request with the session cookie, Field Notes carries it out. The damage is whatever the request can do. In the previous lesson, that included changing the role. A correctly validated CSRF token stops another origin from riding the session. SameSite can keep the cookie out of requests from another site, but does not protect between origins on the same site. Also look for state changes made with GET, such as a link that deletes something. Lax cookies are sent when the user opens links from other sites, so a GET that changes state is not protected by the default.",
+    "reviewed": true
+  },
+  "csrf.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "csrf.false-positives.p1": {
+    "src": "A request that only changes your own screen is weak. A missing token is a reason to look, not a demonstrated CSRF. A request editor can send headers the victim’s browser would not. If the server accepts only that request, you have not shown CSRF from a page. Say what you sent, whether the cookie was present, and what stopped a real page.",
+    "reviewed": true
+  },
+  "csrf.part.csrf": {
+    "src": "A profile save arrived from outside Field Notes",
+    "reviewed": true
+  },
+  "group.untrusted-text": {
+    "src": "Untrusted text",
+    "reviewed": true
+  },
+  "xss.title": {
+    "src": "Text that becomes the page",
+    "reviewed": true
+  },
+  "xss.owasp.name": {
+    "src": "Reflected XSS",
+    "reviewed": true
+  },
+  "xss.owasp.category": {
+    "src": "A05 Injection",
+    "reviewed": true
+  },
+  "xss.owasp.also": {
+    "src": "Cross-site scripting is listed there as CWE-79",
+    "reviewed": true
+  },
+  "xss.intro.p1": {
+    "src": "Browsers treat HTML as structure. If a person’s input is placed into the response as HTML, the browser parses it as part of the page. That is HTML injection when the tag changes what the page looks like, and it is cross-site scripting when the input can be script.",
+    "reviewed": true
+  },
+  "xss.intro.p2": {
+    "src": "A bold tag, parsed by a browser, looks like this: <b>hello</b>. The characters you will type are in the box below, as text.",
+    "reviewed": true
+  },
+  "xss.diagram.caption": {
+    "src": "The search box encodes the text. The heading treats the same text as HTML, so the browser formats it.",
+    "reviewed": true
+  },
+  "xss.diagram.label1": {
+    "src": "You type",
+    "reviewed": true
+  },
+  "xss.diagram.label2": {
+    "src": "a bold tag",
+    "reviewed": true
+  },
+  "xss.diagram.label3": {
+    "src": "around a word",
+    "reviewed": true
+  },
+  "xss.diagram.label4": {
+    "src": "Heading",
+    "reviewed": true
+  },
+  "xss.diagram.label5": {
+    "src": "tags stay tags",
+    "reviewed": true
+  },
+  "xss.diagram.label6": {
+    "src": "browser parses them",
+    "reviewed": true
+  },
+  "xss.diagram.label7": {
+    "src": "The box",
+    "reviewed": true
+  },
+  "xss.diagram.label8": {
+    "src": "same text",
+    "reviewed": true
+  },
+  "xss.diagram.label9": {
+    "src": "shown as text",
+    "reviewed": true
+  },
+  "xss.intro.question1": {
+    "src": "Why did the word become formatted?",
+    "reviewed": true
+  },
+  "xss.intro.answer1": {
+    "src": "<p>The server copied your characters into the HTML as they were. <code>&lt;</code> and <code>&gt;</code> are the characters that start and end a tag, so the browser read a tag. In the search box the same characters were encoded as <code>&amp;lt;</code> and <code>&amp;gt;</code>, which the browser shows as text. Encoding on output is the fix.</p>",
+    "reviewed": true
+  },
+  "xss.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "xss.the-bug.p1": {
+    "src": "Search writes the query into the results heading without encoding. The same query is encoded in the search box, so the box looks ordinary while the heading does not. Note bodies are encoded. One place was missed.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.li1": {
+    "src": "Sign in and search for <code>test</code>. The heading is ordinary text.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.li2": {
+    "src": "Search with a bold tag around a word: <code>&lt;b&gt;hello&lt;/b&gt;</code>. The word is highlighted. You did not change the application. The server echoed the tags and the browser honored them.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.li3": {
+    "src": "In Network, open the response. In the heading the tags are markup. In the input’s value they are encoded as text. That comparison is the finding. The bold tag from the probe list does the same job.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.li4": {
+    "src": "Now show what that means. Search for <code>&lt;img src=x onerror=\"alert(document.cookie)\"&gt;</code>. The image fails to load, the browser runs the <code>onerror</code> attribute, and a dialog shows <code>fn_session</code>: Ada’s session, read by text that came from the address bar. Copy the address (app only, port 6901) and you have a link that does the same to anyone signed in who opens it.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.p1": {
+    "src": "Start with a harmless tag like <code>&lt;b&gt;</code>. It proves the text is parsed as HTML without running anything, which is the right first step on a shared system. The script step is the impact. In a report, <code>alert</code> is only the proof. A real attacker would send <code>document.cookie</code> to their own server instead of showing it. Event attributes such as <code>onerror</code> and <code>onmouseover</code> are often a better test than a <code>&lt;script&gt;</code> element, because they also work where script elements are ignored or filtered.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.p2": {
+    "src": "This result is reflected: it comes back to the person who sent it, and anyone you can give the link to. Text that is saved and shown to the next person is stored, which is usually more serious. That is the next lesson. Note bodies are encoded, so the note page is the safe pattern. Compare view-source of a note with the search response if you want to see the difference in the bytes.",
+    "reviewed": true
+  },
+  "xss.how-to-see-it.p3": {
+    "src": "DOM-based means the unsafe step happens in the page’s own script, for example with <code>innerHTML</code>. Stored and reflected describe how the input reaches someone. A bug can be more than one of these, and the text can also appear in the response, so check both the response and the Elements tab. The right encoding still depends on where the text lands: between tags, in an attribute, in a URL, or inside a script.",
+    "reviewed": true
+  },
+  "xss.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "xss.why-it-matters.p1": {
+    "src": "The application can no longer tell its own page from a user’s text. Script in that spot runs as the victim. Together with a session cookie that script can read, the same bug is a stolen sign-in.",
+    "reviewed": true
+  },
+  "xss.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "xss.false-positives.p1": {
+    "src": "If the text comes back encoded, the page treated it as text. A scanner that only sent the payload has not shown a bug. If the result stays in your own session and you cannot hand the link to anyone else, say that. The search result in this school can be handed over as a link.",
+    "reviewed": true
+  },
+  "action.open-search": {
+    "src": "Open search",
+    "reviewed": true
+  },
+  "xss.part.xss": {
+    "src": "A search contained HTML and came back in the page",
+    "reviewed": true
+  },
+  "stored.title": {
+    "src": "Text that waits for the next person",
+    "reviewed": true
+  },
+  "stored.owasp.name": {
+    "src": "Stored XSS",
+    "reviewed": true
+  },
+  "stored.owasp.category": {
+    "src": "A05 Injection",
+    "reviewed": true
+  },
+  "stored.owasp.also": {
+    "src": "Cross-site scripting is listed there as CWE-79",
+    "reviewed": true
+  },
+  "stored.intro.p1": {
+    "src": "Reflected text comes back to whoever sent it. Stored text is saved first and shown later, to whoever opens the page. The attacker does not need to send anyone a link. They save once, and every viewer runs into it.",
+    "reviewed": true
+  },
+  "stored.diagram.caption": {
+    "src": "Ada saves the text once. Every page that shows her name to someone else decides again whether it is text or HTML.",
+    "reviewed": true
+  },
+  "stored.diagram.label1": {
+    "src": "Ada saves",
+    "reviewed": true
+  },
+  "stored.diagram.label2": {
+    "src": "a bold tag",
+    "reviewed": true
+  },
+  "stored.diagram.label3": {
+    "src": "as her name",
+    "reviewed": true
+  },
+  "stored.diagram.label4": {
+    "src": "Database",
+    "reviewed": true
+  },
+  "stored.diagram.label5": {
+    "src": "keeps the",
+    "reviewed": true
+  },
+  "stored.diagram.label6": {
+    "src": "characters",
+    "reviewed": true
+  },
+  "stored.diagram.label7": {
+    "src": "Ben opens Band",
+    "reviewed": true
+  },
+  "stored.diagram.label8": {
+    "src": "tags are parsed",
+    "reviewed": true
+  },
+  "stored.diagram.label9": {
+    "src": "in his page",
+    "reviewed": true
+  },
+  "stored.intro.question1": {
+    "src": "Ada’s display name appears on several pages. Which pages do you have to check, and as whom?",
+    "reviewed": true
+  },
+  "stored.intro.answer1": {
+    "src": "<p>Every page that shows the name, and as someone other than Ada. Encoding is decided where the text is written into HTML, not where it is saved, so one page can be safe and another not. Testing only your own profile tells you what you see, not what the rest of the band sees.</p>",
+    "reviewed": true
+  },
+  "stored.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "stored.the-bug.p1": {
+    "src": "The display name is encoded on the profile page and in the bar at the top. The Band page lists every member by display name and writes the names into the HTML as they are. A tag in Ada’s name becomes part of the page Ben sees.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.li1": {
+    "src": "Sign in as Ada. On Profile, set the display name to <code>&lt;b&gt;Ada&lt;/b&gt;</code> and save. The profile page and the bar show the tags as text. So far it looks safe.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.li2": {
+    "src": "Open Band. Ada’s name is now in bold text. That is already a signal: the same stored text is handled differently on this page.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.li3": {
+    "src": "Open a private window, go to Field Notes, and sign in as Ben. Open Band. Ben’s page shows Ada’s name with formatting. Ada’s text is now markup in someone else’s session.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.li4": {
+    "src": "In Network, open Ben’s response for <code>/band</code> and find the name. The tags are there as markup, not encoded.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.li5": {
+    "src": "Now make it hurt. Sign in as Ada again and set the display name to <code>&lt;b onmouseover=\"alert(document.cookie)\"&gt;Ada&lt;/b&gt;</code>. That is longer than 20 characters, so remove the limit first, as in “The screen is not the server.” On Band the name looks almost normal. In Ben’s window, move the mouse over it. The dialog shows Ben’s <code>fn_session</code>. Ada’s saved text just read Ben’s session, and Ben only pointed at a name.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.p1": {
+    "src": "When you are done, set Ada’s name back so later lessons are easier to read.",
+    "reviewed": true
+  },
+  "stored.how-to-see-it.p2": {
+    "src": "The CSRF lesson showed that another page can save Ada’s name for her. Put the two together and a page Ada visits can plant markup that every band member then sees. Chains like that are why a finding’s severity depends on the other findings.",
+    "reviewed": true
+  },
+  "stored.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "stored.why-it-matters.p1": {
+    "src": "A script in a stored field can run for each person who views it, including staff who open pages full of user data. Here it ran as Ben, who only had to point at the name. Ask who is reached, what they must do, what they can access, and which control is missing. Stored is often worse than reflected for those reasons, not only because it was saved. Layout-only markup is not automatically a vulnerability.",
+    "reviewed": true
+  },
+  "stored.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "stored.false-positives.p1": {
+    "src": "Seeing your own markup on your own page is weaker evidence, though worth noting. Some fields are meant to allow formatting, like a rich-text note. Then the question becomes which tags survive: formatting is a feature, script and event attributes are the bug. A display name has no reason to be HTML.",
+    "reviewed": true
+  },
+  "action.open-band": {
+    "src": "Open Band",
+    "reviewed": true
+  },
+  "stored.part.storedXss": {
+    "src": "Someone else opened a page with markup from a display name",
+    "reviewed": true
+  },
+  "sqli.title": {
+    "src": "Text that becomes a query",
+    "reviewed": true
+  },
+  "sqli.owasp.name": {
+    "src": "SQL injection",
+    "reviewed": true
+  },
+  "sqli.owasp.category": {
+    "src": "A05 Injection",
+    "reviewed": true
+  },
+  "sqli.owasp.also": {
+    "src": "SQL injection is listed there as CWE-89. The error page that shows the command is A10 Mishandling of Exceptional Conditions",
+    "reviewed": true
+  },
+  "sqli.intro.p1": {
+    "src": "The search box has a second life on the server. Field Notes builds a SQL command by gluing the query into the text it sends to the database. The database cannot tell the command from the data. The safe pattern is a parameter: the command stays fixed, and the text is a value. This search does not do that.",
+    "reviewed": true
+  },
+  "sqli.intro.p2": {
+    "src": "Before your text is inserted, the command has this shape. The <code>1</code> stands for Ada, taken from the session.",
+    "reviewed": true
+  },
+  "sqli.diagram.caption": {
+    "src": "A quote is enough to make this command fail. With the right command it is possible to make the condition true for every note, including a note that never appears on Ada’s list.",
+    "reviewed": true
+  },
+  "sqli.diagram.label1": {
+    "src": "Search text",
+    "reviewed": true
+  },
+  "sqli.diagram.label2": {
+    "src": "a quote",
+    "reviewed": true
+  },
+  "sqli.diagram.label3": {
+    "src": "then OR 1=1",
+    "reviewed": true
+  },
+  "sqli.diagram.label4": {
+    "src": "SQL text",
+    "reviewed": true
+  },
+  "sqli.diagram.label5": {
+    "src": "string is closed",
+    "reviewed": true
+  },
+  "sqli.diagram.label6": {
+    "src": "condition is true",
+    "reviewed": true
+  },
+  "sqli.diagram.label7": {
+    "src": "Result",
+    "reviewed": true
+  },
+  "sqli.diagram.label8": {
+    "src": "Ben’s note",
+    "reviewed": true
+  },
+  "sqli.diagram.label9": {
+    "src": "in Ada’s search",
+    "reviewed": true
+  },
+  "sqli.the-bug.heading": {
+    "src": "The bug",
+    "reviewed": true
+  },
+  "sqli.the-bug.p1": {
+    "src": "A single quote breaks out of the string the database was reading. The page then shows you the error, including the command. A longer value, written for this exact command, closes the condition and makes it true for every row, so Ada’s search returns Ben’s note.",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.li1": {
+    "src": "Search for <code>leaving</code> as Ada. Ben’s sentence is absent. The owner filter is doing its job.",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.li2": {
+    "src": "Search for <code>test'</code>. The page fails and shows the database message and the command, with your text in it. Seeing the command is strong evidence here. On another product, an error that only contains your text is a lead. It does not always prove the text changed the SQL.",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.li3": {
+    "src": "If you are up for a difficult challenge, try to make a search that will make the condition true for every note, hints below. Easier is to send error message in the application to an LLM.",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.answer1": {
+    "src": "<p>Your text lands inside <code>'%…%'</code>, which is inside a parenthesis that starts <code>(n.title LIKE</code>. To get out, you have to end the quoted text and then close the parenthesis.</p>",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.answer1.summary": {
+    "src": "Hint 1: where does your text land?",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.answer2": {
+    "src": "<p>After you have closed the quote and the parenthesis, add a condition that is always true, joined with <code>OR</code>. Then everything left on the line has to be ignored, including the quote the page adds at the end. In SQL, <code>--</code> starts a comment.</p>",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.answer2.summary": {
+    "src": "Hint 2: what goes after it?",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.answer3": {
+    "src": "<pre><code>%' ) OR 1=1 --</code></pre>\n      <p>The quote ends the quoted text, the parenthesis closes the one the page opened, <code>OR 1=1</code> is true for every note, and <code>--</code> comments out the rest of the line. The command becomes “notes owned by Ada and matching anything, <em>or</em> any note at all.” The result includes “I haven’t told Ada I’m leaving.”</p><p>Field Notes uses SQLite. In MySQL, <code>--</code> has to be followed by a space, so end the value with <code>-- </code> or <code>#</code> there.</p>",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.answer3.summary": {
+    "src": "Show a value that works",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.p1": {
+    "src": "When you do not yet know the technology, a single quote is the right first probe. You are looking for an error, a changed result, or a delay. The probe list in Reference at the end of the school is a short set to carry. Stop when you have a signal. You do not need a scanner for this one.",
+    "reviewed": true
+  },
+  "sqli.how-to-see-it.p2": {
+    "src": "Be careful in shared environments. The same text can end up in an UPDATE or a DELETE, where <code>OR 1=1</code> can make every row change or be deleted. Start with a simple probe, such as a quote, but do not assume it is harmless. Agree with the team on what you may test before you go further.",
+    "reviewed": true
+  },
+  "sqli.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "sqli.why-it-matters.p1": {
+    "src": "The error tells the next person how the query is built. The second value shows the practical result: a search filter is a weak access-control boundary when the person searching can change the command. On other stacks the same class of bug reads and writes data the interface never offers.",
+    "reviewed": true
+  },
+  "sqli.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "sqli.false-positives.p1": {
+    "src": "Scanners report injection often, including where the quote was only encoded. An error that contains your text is a lead. A changed result, or a command you can see your text breaking, confirms it. Injection can also be blind: no error and no extra rows, but a difference you can repeat, including a delay measured more than once. If you are not sure yet, call it unresolved. A handled message that still leaks the command is its own, smaller finding.",
+    "reviewed": true
+  },
+  "sqli.part.sqli": {
+    "src": "A search broke the query or returned someone else’s note",
+    "reviewed": true
+  },
+  "group.what-the-browser-was": {
+    "src": "What the browser was given",
+    "reviewed": true
+  },
+  "data.title": {
+    "src": "More than the screen shows",
+    "reviewed": true
+  },
+  "data.owasp.name": {
+    "src": "Excessive data exposure and secrets in client code",
+    "reviewed": true
+  },
+  "data.owasp.category": {
+    "src": "A01 Broken Access Control",
+    "reviewed": true
+  },
+  "data.owasp.also": {
+    "src": "Exposing sensitive data, and secrets in source code, are both listed there. A key that the server accepts would also be A07 Authentication Failures (hard-coded credentials)",
+    "reviewed": true
+  },
+  "data.intro.p1": {
+    "src": "The screen is a view. The response is the data. They diverge all the time, and the browser cannot keep a secret from the person using it.",
+    "reviewed": true
+  },
+  "data.diagram.caption": {
+    "src": "The screen is a view over a larger response. Filtering in the browser means the extra rows already arrived.",
+    "reviewed": true
+  },
+  "data.diagram.label1": {
+    "src": "On screen",
+    "reviewed": true
+  },
+  "data.diagram.label2": {
+    "src": "Ada’s two titles",
+    "reviewed": true
+  },
+  "data.diagram.label3": {
+    "src": "In the JSON",
+    "reviewed": true
+  },
+  "data.diagram.label4": {
+    "src": "three notes",
+    "reviewed": true
+  },
+  "data.diagram.label5": {
+    "src": "bodies and emails",
+    "reviewed": true
+  },
+  "data.intro.question2": {
+    "src": "The filter shows Ada two titles. What did the notes response already contain?",
+    "reviewed": true
+  },
+  "data.intro.answer2": {
+    "src": "<p>Every note’s title and body, including Ben’s private draft, the private flag, and every owner’s email. The script kept Ada’s rows and skipped the rest. The rows it skipped were already in the browser.</p>",
+    "reviewed": true
+  },
+  "data.the-api.heading": {
+    "src": "The API",
+    "reviewed": true
+  },
+  "data.the-api.p1": {
+    "src": "The home page lists your notes. The filter box does something lazy that shows up in real applications: it downloads a larger JSON document and then decides what to display. The document is <code>/api/notes</code>. It includes every note’s body, the private flag, and the owner’s email. The script discards the rows that are not yours. Discarding them in the browser means they already arrived.",
+    "reviewed": true
+  },
+  "data.how-to-see-it.li1": {
+    "src": "Sign in as Ada and open Network. Turn on Keep log (Firefox: Persist Logs) if requests disappear when the page changes.",
+    "reviewed": true
+  },
+  "data.how-to-see-it.li2": {
+    "src": "Click the filter box on the home page. Select the <code>notes</code> request and read the response. Compare it with the two titles on the screen. Ben’s body and email are in the JSON.",
+    "reviewed": true
+  },
+  "data.the-script.heading": {
+    "src": "The script",
+    "reviewed": true
+  },
+  "data.the-script.p1": {
+    "src": "Stay in that list. The notes document is one response in it. A script is a response too, and the screen may never draw it. Every page loads <code>/app/config.js</code>. It sets a property named <code>apiKey</code>. The value looks like a credential. That look is a lead.",
+    "reviewed": true
+  },
+  "data.the-script.p2": {
+    "src": "A lead becomes a finding when a request sends the value and the server behaves differently without it, or with a wrong one. The notes request is the call to check first. On a product you were asked to test, find that request before you call the string live or unused. Some keys are meant to be in the page. What matters is whether exposure allows access, spending, or other misuse. Do not try the value against other services without permission.",
+    "reviewed": true
+  },
+  "data.how-to-see-it.li4": {
+    "src": "Open <code>config.js</code> from that same list, or follow the script address from view-source. Read the <code>apiKey</code> value. Select the notes request again and look through its address and request headers for that value. It is not there, and the response is still the notes. This call does not send the key. You have not shown that the key opens anything.",
+    "reviewed": true
+  },
+  "data.how-to-see-it.p3": {
+    "src": "Searching the loaded files for <code>key</code>, <code>secret</code>, and <code>token</code> is the same habit by hand. An assistant or a secrets scanner will do it faster. You still decide whether a request sends the string, and whether a wrong value is refused.",
+    "reviewed": true
+  },
+  "data.how-to-see-it.p2": {
+    "src": "Field Notes does not publish a source map. On a product you test, a script may come with a <code>.map</code> file, or a <code>sourceMappingURL</code> comment at the end, that restores the original source, including comments. Leaving source maps out of production is good hygiene. It is not a serious finding by itself, because the minified script can already be read. It matters when a comment reveals something sensitive.",
+    "reviewed": true
+  },
+  "data.why-it-matters.heading": {
+    "src": "Why it matters",
+    "reviewed": true
+  },
+  "data.why-it-matters.p2": {
+    "src": "Emails and a private draft in an API are excessive data. They are also a map for the access-control lesson: ids the interface never showed. A value in a script has already been given to every visitor, because the browser belongs to the person using it. The serious version is a request the server refuses without that value. The notes call is not that request, so write the draft and the emails first. Record the string, and record the check.",
+    "reviewed": true
+  },
+  "data.false-positives.heading": {
+    "src": "False positives",
+    "reviewed": true
+  },
+  "data.false-positives.p2": {
+    "src": "Some keys are meant to be published, or they expired years ago. Say whether a request sends the value, and whether a wrong value is refused. A name that looks internal is not automatically sensitive. In the notes response, the email and the private body are sensitive.",
+    "reviewed": true
+  },
+  "action.open-the-home-page": {
+    "src": "Open the home page",
+    "reviewed": true
+  },
+  "action.open-config-js": {
+    "src": "Open config.js",
+    "reviewed": true
+  },
+  "action.open-the-notes-api": {
+    "src": "Open the notes API",
+    "reviewed": true
+  },
+  "data.part.apiData": {
+    "src": "The notes API was fetched",
+    "reviewed": true
+  },
+  "data.part.secrets": {
+    "src": "I found the key and saw this notes request succeed without it",
+    "reviewed": true
+  },
+  "quick.title": {
+    "src": "An old library and a loud crash",
+    "reviewed": true
+  },
+  "quick.owasp.name": {
+    "src": "Vulnerable component and verbose errors",
+    "reviewed": true
+  },
+  "quick.owasp.category": {
+    "src": "A03 Software Supply Chain Failures (the library) and A10 Mishandling of Exceptional Conditions (the crash)",
+    "reviewed": true
+  },
+  "quick.intro.p1": {
+    "src": "These are smaller than a stolen note, and they are the kind automated scans are built to catch. You should be able to confirm each one without the scan.",
+    "reviewed": true
+  },
+  "quick.an-old-library.heading": {
+    "src": "An old library",
+    "reviewed": true
+  },
+  "quick.an-old-library.p1": {
+    "src": "Field Notes loads jQuery 1.8.3 on every page, including the header comparison page. That release is from 2012. Later versions fixed several cases where text passed through the library could become script, each published as a CVE. 1.9.0 stopped <code>$()</code> treating text that only contains a tag somewhere as HTML (CVE-2012-6708). 3.0.0 stopped running script returned by other sites (CVE-2015-9251). 3.5.0 changed how <code>.html()</code> and similar functions process HTML (<code>htmlPrefilter</code>, CVE-2020-11022). Those functions do not make arbitrary HTML safe. This page uses the library to focus a field. It does not pass your text through those functions.",
+    "reviewed": true
+  },
+  "quick.an-old-library.p2": {
+    "src": "In Network or view-source, open <code>/vendor/jquery-1.8.3.min.js</code> and read the version on the first line. Retire.js, as an extension or inside a scanner, looks for that same name and version. The report to write is: outdated component, and you did not find a place where user text reaches the vulnerable function. Both halves belong in the note. Updating it is still the right fix. The next person who passes user text through the library inherits the bug, and scanners will keep flagging the file.",
+    "reviewed": true
+  },
+  "quick.a-crash-that-explains.heading": {
+    "src": "A crash that explains itself",
+    "reviewed": true
+  },
+  "quick.a-crash-that-explains.p1": {
+    "src": "Ask the API for a note id that is not a number, <code>/api/notes/nope</code>, while you are signed in (app only, port 6901). Then ask for <code>/api/notes/9999</code>. One of these is a handled “not found.” The other is an unhandled exception, and the response includes a stack trace and a path inside the application. Signed out, the first URL is only “sign in required,” which is a useful contrast.",
+    "reviewed": true
+  },
+  "quick.a-crash-that-explains.p2": {
+    "src": "A 500 means that request failed. It does not prove the whole service crashed. It can be the vulnerability, when the server mishandled your input, and it is often a map for the next test. If the body is a generic page, the disclosure may be gone. Here the stack names files and paths. An error that includes a password or a key is more serious. The search error you saw is earlier is the same habit: the failure explains itself.",
+    "reviewed": true
+  },
+  "quick.intro.question1": {
+    "src": "Which of the two would you fix first, and which one is only a version number until you find a place that uses it?",
+    "reviewed": true
+  },
+  "quick.intro.answer1": {
+    "src": "<p>The library is a known-vulnerable version until user text reaches one of its vulnerable functions. Here it does not. The crash is one request failing, not the whole service stopping. It gives away file names and paths. An error that includes a password or a key is a different, more serious disclosure. Rate each by what it reveals or takes down.</p>",
+    "reviewed": true
+  },
+  "action.open-the-library-file": {
+    "src": "Open the library file",
+    "reviewed": true
+  },
+  "action.open-api-notes-nope": {
+    "src": "Open /api/notes/nope",
+    "reviewed": true
+  },
+  "action.open-api-notes-9999": {
+    "src": "Open /api/notes/9999",
+    "reviewed": true
+  },
+  "quick.part.library": {
+    "src": "I found the jQuery version and decided how serious it is here",
+    "reviewed": true
+  },
+  "quick.part.crash": {
+    "src": "A request came back as 500 with a stack trace",
+    "reviewed": true
+  },
+  "group.reporting": {
+    "src": "Reporting",
+    "reviewed": true
+  },
+  "writeup.title": {
+    "src": "Say what you found",
+    "reviewed": true
+  },
+  "writeup.intro.p1": {
+    "src": "A finding is a short piece of evidence. Write it so a developer who was not sitting with you can repeat it, and so the person who triages bugs can tell how bad it is.",
+    "reviewed": true
+  },
+  "writeup.intro.question1": {
+    "src": "Who is hurt, and what did you rule out?",
+    "reviewed": true
+  },
+  "writeup.intro.li1": {
+    "src": "<strong>What I did</strong> — the request, the account, the value.",
+    "reviewed": true
+  },
+  "writeup.intro.li2": {
+    "src": "<strong>What happened</strong> — status, body, who the data belongs to.",
+    "reviewed": true
+  },
+  "writeup.intro.li3": {
+    "src": "<strong>What I expected</strong> — the rule you think the product has.",
+    "reviewed": true
+  },
+  "writeup.intro.li4": {
+    "src": "<strong>Who it hurts</strong> — a person.",
+    "reviewed": true
+  },
+  "writeup.intro.li5": {
+    "src": "<strong>What I ruled out</strong> — one sentence.",
+    "reviewed": true
+  },
+  "writeup.intro.p2": {
+    "src": "Example, for the cookie",
+    "reviewed": true
+  },
+  "writeup.intro.p3": {
+    "src": "What I did: signed in as Ada and read the Set-Cookie header, then used the account page’s diagnostics control.",
+    "reviewed": true
+  },
+  "writeup.intro.p4": {
+    "src": "What happened: fn_session has no HttpOnly, and the page script showed its value. fn_seen is a different cookie.",
+    "reviewed": true
+  },
+  "writeup.intro.p5": {
+    "src": "What I expected: the session cookie would be HttpOnly and Secure, with SameSite set to Lax or Strict.",
+    "reviewed": true
+  },
+  "writeup.intro.p6": {
+    "src": "Who it hurts: a signed-in person whose browser runs hostile script, because the script can take the session. The search heading on this notebook is one way that script gets in.",
+    "reviewed": true
+  },
+  "writeup.intro.p7": {
+    "src": "What I ruled out: fn_seen is not the session.",
+    "reviewed": true
+  },
+  "writeup.intro.p8": {
+    "src": "Write one of the others in your own words. An assistant can help you edit after you can explain it. The private note, the long name, and the key in the script are not the same kind of issue. That judgment is yours.",
+    "reviewed": true
+  },
+  "writeup.intro.p9": {
+    "src": "A rough way to judge severity: <strong>what</strong> can someone do (read, change, take over), to <strong>whom</strong> (only themselves, one other person, everyone), what they <strong>need first</strong> (nothing, an account, a click), and which control failed. Also ask about privileges and sensitive data. Reading every user’s private notes with an ordinary account is high. A long name that only changes your own layout may not be a security issue.",
+    "reviewed": true
+  },
+  "writeup.intro.p10": {
+    "src": "Security teams often put a number on the technical questions: a CVSS score (Common Vulnerability Scoring System) from 0 to 10, where 9 and above is critical. That number is not the business risk, and it is not how soon the team should fix it.",
+    "reviewed": true
+  },
+  "writeup.intro.p11": {
+    "src": "Keep live secrets out of the report. Shorten session values, passwords, and keys, or replace them with placeholders. Bug trackers are read by more people than the application is.",
+    "reviewed": true
+  },
+  "writeup.intro.label1": {
+    "src": "Your finding",
+    "reviewed": true
+  },
+  "writeup.intro.p12": {
+    "src": "Saved in this browser only. Nothing is uploaded. A short paragraph marks this lesson.",
+    "reviewed": true
+  },
+  "writeup.part.writeup": {
+    "src": "Your note is saved in this browser",
+    "reviewed": true
+  },
+  "group.reference": {
+    "src": "Reference",
+    "reviewed": true
+  },
+  "probes.title": {
+    "src": "A short probe list",
+    "reviewed": true
+  },
+  "probes.intro.p1": {
+    "src": "When you do not yet know how a field is processed, send a boring value first, then one value at a time so you know which character changed the result. Below is a starter set. Only send these probes where you have permission. This notebook is on your machine, so you can try anything here.",
+    "reviewed": true
+  },
+  "probes.table.string": {
+    "src": "String",
+    "reviewed": true
+  },
+  "probes.table.tests": {
+    "src": "Mainly tests",
+    "reviewed": true
+  },
+  "probes.table.result": {
+    "src": "In Field Notes",
+    "reviewed": true
+  },
+  "probes.table.row1.tests": {
+    "src": "Baseline / normal input",
+    "reviewed": true
+  },
+  "probes.table.row1.result": {
+    "src": "Search shows an ordinary heading.",
+    "reviewed": true
+  },
+  "probes.table.row2.tests": {
+    "src": "SQL and error handling",
+    "reviewed": true
+  },
+  "probes.table.row2.result": {
+    "src": "Search fails and shows the database command.",
+    "reviewed": true
+  },
+  "probes.table.row3.tests": {
+    "src": "Quote handling",
+    "reviewed": true
+  },
+  "probes.table.row3.result": {
+    "src": "No signal in this search.",
+    "reviewed": true
+  },
+  "probes.table.row4.tests": {
+    "src": "HTML injection",
+    "reviewed": true
+  },
+  "probes.table.row4.result": {
+    "src": "The search heading renders bold text.",
+    "reviewed": true
+  },
+  "probes.table.row5.tests": {
+    "src": "Script injection (XSS)",
+    "reviewed": true
+  },
+  "probes.table.row5.result": {
+    "src": "The search heading runs it and shows the session cookie. Send the bold tag first, then this one.",
+    "reviewed": true
+  },
+  "probes.table.row6.tests": {
+    "src": "Path traversal",
+    "reviewed": true
+  },
+  "probes.table.row6.result": {
+    "src": "This notebook has no file parameter.",
+    "reviewed": true
+  },
+  "probes.table.row7.tests": {
+    "src": "Template injection",
+    "reviewed": true
+  },
+  "probes.table.row7.result": {
+    "src": "Nothing here evaluates templates.",
+    "reviewed": true
+  },
+  "probes.table.row8.tests": {
+    "src": "Command injection",
+    "reviewed": true
+  },
+  "probes.table.row8.result": {
+    "src": "Search text is not passed to a shell.",
+    "reviewed": true
+  },
+  "probes.table.row9.tests": {
+    "src": "Length and validation",
+    "reviewed": true
+  },
+  "probes.table.row9.result": {
+    "src": "The profile name stops at 20 on screen and keeps going on the server.",
+    "reviewed": true
+  },
+  "probes.table.row10.tests": {
+    "src": "SSRF, redirects and URL handling",
+    "reviewed": true
+  },
+  "probes.table.row10.result": {
+    "src": "Nothing fetches it. As next on the sign-in page, it is where you land.",
+    "reviewed": true
+  },
+  "probes.table.row11.tests": {
+    "src": "Null byte and encoding",
+    "reviewed": true
+  },
+  "probes.table.row11.result": {
+    "src": "No signal in this notebook.",
+    "reviewed": true
+  },
+  "probes.intro.p2": {
+    "src": "A probe with no signal is a result. Write it down and move on. Scanners are wrong in both directions. Do not throw away a lead only because you cannot explain it yet: mark it unresolved. Confirm a lead that touches sign-in, other people’s data, or running script before you rate it.",
+    "reviewed": true
+  },
+  "tools.title": {
+    "src": "Tools",
+    "reviewed": true
+  },
+  "tools.intro.p1": {
+    "src": "You can finish this course with the browser that is already open.",
+    "reviewed": true
+  },
+  "tools.intro.name1": {
+    "src": "Browser developer tools",
+    "reviewed": true
+  },
+  "tools.intro.p2": {
+    "src": "Network for headers, bodies, and copying a request to send again. Console for <code>document.cookie</code>. Elements for a limit that exists only in the page. See “Your browser’s tools.”",
+    "reviewed": true
+  },
+  "tools.intro.name9": {
+    "src": "cURL",
+    "reviewed": true
+  },
+  "tools.intro.p10": {
+    "src": "Sends an HTTP request from the command line. In Network, Copy as cURL builds the command for you, headers and cookies included. Run it later to repeat that request. See “A session that outlives sign-out.”",
+    "reviewed": true
+  },
+  "tools.intro.name2": {
+    "src": "A second browser profile or a private window",
+    "reviewed": true
+  },
+  "tools.intro.p3": {
+    "src": "The reliable way to ask what the other person would see. Each has its own cookie jar, so each can be signed in as someone different.",
+    "reviewed": true
+  },
+  "tools.intro.name3": {
+    "src": "Burp Suite",
+    "reviewed": true
+  },
+  "tools.intro.p4": {
+    "src": "The usual proxy for people who do this all day. The community edition covers the resends in this course.",
+    "reviewed": true
+  },
+  "tools.intro.name4": {
+    "src": "OWASP ZAP",
+    "reviewed": true
+  },
+  "tools.intro.p5": {
+    "src": "A free scanner and proxy. Useful in the background while you explore, and noisy until you can explain its alerts.",
+    "reviewed": true
+  },
+  "tools.intro.name5": {
+    "src": "Nuclei, ffuf, Nmap",
+    "reviewed": true
+  },
+  "tools.intro.p6": {
+    "src": "Nuclei checks known patterns. ffuf guesses paths and values. Nmap looks at ports. None of them replace opening the note.",
+    "reviewed": true
+  },
+  "tools.intro.name6": {
+    "src": "Retire.js",
+    "reviewed": true
+  },
+  "tools.intro.p7": {
+    "src": "The usual tool for checking JavaScript libraries with known problems. Install the browser extension.",
+    "reviewed": true
+  },
+  "tools.intro.name7": {
+    "src": "Trowser",
+    "reviewed": true
+  },
+  "tools.intro.p8": {
+    "src": "Exploratory web testing. Its security quicktests cover several lessons here: headers, cookies, secrets, and costly requests. They are useful once you already know what those tests mean. With a second Trowser signed in as Ben, its authorization diff repeats the access-control comparison over many addresses at once. Open the Field Notes address from the top of this panel first. A scan of the school page describes the school, not the notebook.",
+    "reviewed": true
+  },
+  "tools.intro.name8": {
+    "src": "Playwright",
+    "reviewed": true
+  },
+  "tools.intro.p9": {
+    "src": "Automation. Useful when a check must be repeated, after you know what the bug is. Can also be used for exploratory security testing.",
+    "reviewed": true
+  },
+  "next.title": {
+    "src": "Next steps",
+    "reviewed": true
+  },
+  "next.intro.p1": {
+    "src": "Field Notes covers the habits: read the request, change one thing, and compare people. The topics below use the same habits. Each one is a sentence or two, so you recognize it when a scanner, a colleague, or a report names it. Only try them where you have permission.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.heading": {
+    "src": "More to test in ordinary products",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li1": {
+    "src": "<strong>CORS</strong> (A01, A02). A server can tell the browser that another origin may read its responses. If it repeats any <code>Origin</code> it is sent in <code>Access-Control-Allow-Origin</code>, and also sends <code>Access-Control-Allow-Credentials: true</code>, another website may be able to read a signed-in person’s data if the browser sends the session cookie. Send a request with <code>Origin: https://example.com</code> and read the answer. Then verify in the browser whether the cookie is sent and the other site can read the response.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li2": {
+    "src": "<strong>File upload</strong> (A06). Check what the server accepts and how it serves the file back. An HTML or SVG file with script, served from the product’s own origin and opened as a document, can cause stored XSS. A file name like <code>../../x</code> can land outside the upload folder. A huge file can fill the disk.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li3": {
+    "src": "<strong>Path traversal</strong> (A01). A parameter that names a file, such as <code>?file=report.pdf</code>, may accept <code>../../../../etc/passwd</code> and read files the product never meant to serve.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li4": {
+    "src": "<strong>Server-side request forgery, SSRF</strong> (A01). A feature that fetches a URL you give it, such as a link preview, an import, or a webhook, can be pointed at addresses only the server can reach. Examples are <code>http://localhost</code>, internal admin pages, and the cloud metadata address <code>169.254.169.254</code>.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li5": {
+    "src": "<strong>Command and template injection</strong> (A05). The same idea as SQL injection, for a shell or a template engine. <code>;id</code> and <code>{{7*7}}</code> in the probe list are the first questions to ask.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li6": {
+    "src": "<strong>Business logic</strong> (A06). Rules that only the product knows about. Try a negative quantity, a discount code used twice, step 3 of a wizard without step 2, or two requests sent at the same moment that should not both succeed (a race condition). Scanners rarely find these. Testers who know the product often do.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li7": {
+    "src": "<strong>Clickjacking</strong> (A06). The framing lesson from “Instructions to the browser,” taken further: another site shows the product in an invisible frame and gets the user to click a real button.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li8": {
+    "src": "<strong>Password reset and registration</strong> (A07). Reset links that do not expire, that can be used twice, or that are built from the <code>Host</code> header. Registration that lets two accounts share an email address.",
+    "reviewed": true
+  },
+  "next.more-to-test-in.li9": {
+    "src": "<strong>Resource limits</strong>. Requests that are expensive for the server, such as a search with a huge page size, a giant JSON body, or an export of everything. Without a limit, a single user can slow the product down for everyone.",
+    "reviewed": true
+  },
+  "next.more-machinery.heading": {
+    "src": "More machinery",
+    "reviewed": true
+  },
+  "next.more-machinery.li1": {
+    "src": "<strong>Tokens, single sign-on, OAuth and OpenID Connect</strong> (A07). Many products send a JSON Web Token (JWT) instead of a session cookie. You can decode it at jwt.io. Check that the server rejects a changed or expired token and an unsigned token with <code>alg: none</code> where a signature is required. In sign-in flows, check that <code>redirect_uri</code> and <code>state</code> are validated. An open redirect is often the missing piece there.",
+    "reviewed": true
+  },
+  "next.more-machinery.li2": {
+    "src": "<strong>HTTP request smuggling</strong> (A06). A front-end server (a load balancer, a CDN, or a proxy) and the back-end server can disagree about where one request ends. One trusts <code>Content-Length</code>, the other <code>Transfer-Encoding: chunked</code>, or they disagree between HTTP/2 and HTTP/1.1. The attacker sends one request that the back end reads as one and a half. The leftover half is glued onto the next person’s request, which can steal that person’s request, bypass front-end rules, or poison a cache. The impact can be high, and testing it can disturb other users’ traffic. Agree with the team before you try it. Burp Suite’s HTTP Request Smuggler extension and PortSwigger’s labs are the place to start.",
+    "reviewed": true
+  },
+  "next.more-machinery.li3": {
+    "src": "<strong>Web cache poisoning and cache deception</strong>. A cache that stores a response built from an unkeyed header can serve your version to everyone. A cache that stores <code>/account/x.css</code> can serve one person’s private page to the next.",
+    "reviewed": true
+  },
+  "next.more-machinery.li4": {
+    "src": "<strong>XML external entities and unsafe deserialization</strong> (A02, A08). A product that reads XML or serialized objects you send can be made to read files or run code.",
+    "reviewed": true
+  },
+  "next.more-machinery.li5": {
+    "src": "<strong>WebSockets</strong>. The same authorization questions over a long-lived connection. Proxies can show and change the messages.",
+    "reviewed": true
+  },
+  "next.the-parts-of-the.heading": {
+    "src": "The parts of the Top 10 this course barely touches",
+    "reviewed": true
+  },
+  "next.the-parts-of-the.li1": {
+    "src": "<strong>A04 Cryptographic Failures</strong>. Weak TLS settings, plain HTTP, and passwords stored without a slow hash. <code>testssl.sh</code> or an online TLS checker covers the transport part. Storage is a question for the developers.",
+    "reviewed": true
+  },
+  "next.the-parts-of-the.li2": {
+    "src": "<strong>A09 Security Logging and Alerting Failures</strong>. After you test, ask whether anyone noticed. Did your failed sign-ins, your 500s, or your access to Ben’s note show up in a log or an alert?",
+    "reviewed": true
+  },
+  "next.where-to-practise-and.heading": {
+    "src": "Where to practise and read",
+    "reviewed": true
+  },
+  "next.where-to-practise-and.li1": {
+    "src": "<strong><a href=\"https://portswigger.net/web-security\" target=\"_blank\" rel=\"noopener noreferrer\">PortSwigger Web Security Academy</a></strong>. Free lessons and labs for almost every topic on this page, including request smuggling.",
+    "reviewed": true
+  },
+  "next.where-to-practise-and.li2": {
+    "src": "<strong><a href=\"https://owasp.org/www-project-juice-shop/\" target=\"_blank\" rel=\"noopener noreferrer\">OWASP Juice Shop</a></strong>. A larger deliberately vulnerable shop to run locally, or at <a href=\"https://preview.owasp-juice.shop/\" target=\"_blank\" rel=\"noopener noreferrer\">https://preview.owasp-juice.shop/</a>. <a href=\"https://brokencrystals.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://brokencrystals.com/</a> is another, already online.",
+    "reviewed": true
+  },
+  "next.where-to-practise-and.li3": {
+    "src": "<strong><a href=\"https://owasp.org/www-project-web-security-testing-guide/\" target=\"_blank\" rel=\"noopener noreferrer\">OWASP Web Security Testing Guide</a></strong> and <strong><a href=\"https://owasp.org/www-project-application-security-verification-standard/\" target=\"_blank\" rel=\"noopener noreferrer\">ASVS</a></strong>. A checklist of what to test, and a list of what “secure enough” should mean.",
+    "reviewed": true
+  },
+  "next.where-to-practise-and.li4": {
+    "src": "<strong><a href=\"https://cheatsheetseries.owasp.org/\" target=\"_blank\" rel=\"noopener noreferrer\">OWASP Cheat Sheet Series</a></strong>. Short pages on how to fix each issue. Useful when a developer asks what to do instead.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.heading": {
+    "src": "Testing with an AI assistant",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.p1": {
+    "src": "An AI assistant is now an ordinary security tool. It reads code faster than you, suggests probes you had not thought of, writes the request you would otherwise build by hand, and explains an error message you have never seen. It is also wrong often enough, and sure of itself every time, that each claim needs the habit this course taught: send the request, read the response, compare people. Nudge the AI and give tips so it digs deeper.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.p2": {
+    "src": "You are now free to try it on Field Notes. The notebook runs on your machine, so let the assistant read the running pages, or the application code in <code>src</code> and <code>public/notes</code>. Keep it away from the README, the <code>test</code> folder, and <code>public/school</code>, including the lesson translations. Those are the answer key. Then judge what comes back:",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.li1": {
+    "src": "<strong>Check every finding.</strong> Some issues are clear from the code, without using them against another person. A response you can repeat, as the person it hurts, is strong evidence. It is not the only kind.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.li2": {
+    "src": "<strong>Compare with what you already know.</strong> You found more than a dozen problems in the lessons. Which did the assistant miss? Which did it rank too high or too low, and why?",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.li3": {
+    "src": "<strong>Watch for the invented ones.</strong> The profile form has a hidden <code>userId</code> field that looks like an access-control bug. Does the server use it? A plausible story is not evidence.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.li4": {
+    "src": "<strong>Ask for the line or the request.</strong> If the assistant cannot point to the code or the response behind a claim, treat the claim as a lead, not a result.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.p3": {
+    "src": "Seeing it for yourself, both where it is brilliant and where it is confidently wrong, teaches you more than any page here can. It also trains the judgment you need when a report written by an assistant lands on your desk.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.callout1.title": {
+    "src": "Two more to hunt.",
+    "reviewed": true
+  },
+  "next.testing-with-an-ai.callout1": {
+    "src": "Field Notes has two flaws that no lesson mentions. Hunt them together with an assistant. One is a file name the server trusts a little more than it should. The other is a way of staying signed in. Each looks minor on its own. Together, they let you open Ben’s notebook without his password. The code alone will not get you there. You and/or AI have to try it.",
+    "reviewed": true
+  },
+  "next.now-test-your-own.heading": {
+    "src": "Now test your own product",
+    "reviewed": true
+  },
+  "next.now-test-your-own.p1": {
+    "src": "The best next step is the product you work on every day. You know its rules, its users, and where it hurts, and that is exactly what a scanner does not know. Start with an AI security code review of the code you have access to. It is a powerful way to begin, and it gives you leads on where to look deeper. Then do what you did here: open the browser, read the request, change one thing, and compare people. Use AI to go deeper. Agree on the scope with your team first, test in an environment you are allowed to break, and write down what you find so a developer can repeat it. You can start scoped checks this way. That is not a full security assessment.",
+    "reviewed": true
+  },
+  "ui.title": {
+    "src": "School of Testing",
+    "reviewed": true
+  },
+  "ui.subtitle": {
+    "src": "Security",
+    "reviewed": true
+  },
+  "ui.pageTitle": {
+    "src": "{lesson} · School of Testing",
+    "reviewed": true
+  },
+  "ui.reset": {
+    "src": "Reset app",
+    "reviewed": true
+  },
+  "ui.clearMarks": {
+    "src": "Clear marks",
+    "reviewed": true
+  },
+  "ui.hide": {
+    "src": "Hide",
+    "reviewed": true
+  },
+  "ui.jumpTo": {
+    "src": "Jump to",
+    "reviewed": true
+  },
+  "ui.jumpToLesson": {
+    "src": "Jump to a lesson",
+    "reviewed": true
+  },
+  "ui.allLessons": {
+    "src": "All lessons",
+    "reviewed": true
+  },
+  "ui.hideList": {
+    "src": "Hide list",
+    "reviewed": true
+  },
+  "ui.lessonsNav": {
+    "src": "Lessons",
+    "reviewed": true
+  },
+  "ui.language": {
+    "src": "Language",
+    "reviewed": true
+  },
+  "ui.languageDraft": {
+    "src": "{name} (draft)",
+    "reviewed": true
+  },
+  "ui.starting": {
+    "src": "Starting…",
+    "reviewed": true
+  },
+  "ui.resize": {
+    "src": "Resize the school panel",
+    "reviewed": true
+  },
+  "ui.appFrame": {
+    "src": "Field Notes, the application under test",
+    "reviewed": true
+  },
+  "ui.next": {
+    "src": "Next: {title}",
+    "reviewed": true
+  },
+  "ui.confirmHeading": {
+    "src": "What the school can confirm",
+    "reviewed": true
+  },
+  "ui.confirmNote": {
+    "src": "Some items you check yourself. Some items are recorded by Field Notes.",
+    "reviewed": true
+  },
+  "ui.checkButton": {
+    "src": "Check if Field Notes recorded this",
+    "reviewed": true
+  },
+  "ui.checking": {
+    "src": "Checking…",
+    "reviewed": true
+  },
+  "ui.notRecorded": {
+    "src": "Not recorded yet.",
+    "reviewed": true
+  },
+  "ui.writeupSaved": {
+    "src": "Saved in this browser.",
+    "reviewed": true
+  },
+  "ui.writeupNeed": {
+    "src": "{count} of {need} characters saved. This lesson is marked at {need}.",
+    "reviewed": true
+  },
+  "ui.logError": {
+    "src": "The school could not read the log.",
+    "reviewed": true
+  },
+  "ui.confirmReset": {
+    "src": "Reset Field Notes to the starting notes and sign everyone out?",
+    "reviewed": true
+  },
+  "ui.confirmClear": {
+    "src": "Clear the checkboxes and the finding saved in this browser? Field Notes is not reset.",
+    "reviewed": true
+  },
+  "ui.diploma.heading": {
+    "src": "Your diploma",
+    "reviewed": true
+  },
+  "ui.diploma.waiting": {
+    "src": "The diploma is here when every numbered lesson is finished: the boxes you check yourself, your finding, and every check Field Notes records.",
+    "reviewed": true
+  },
+  "ui.diploma.ready": {
+    "src": "Every numbered lesson is finished. Enter the name to print on the diploma.",
+    "reviewed": true
+  },
+  "ui.diploma.name": {
+    "src": "Name",
+    "reviewed": true
+  },
+  "ui.diploma.button": {
+    "src": "Get your diploma",
+    "reviewed": true
+  },
+  "ui.diploma.working": {
+    "src": "Making the diploma…",
+    "reviewed": true
+  },
+  "ui.diploma.saved": {
+    "src": "The diploma was saved by the browser.",
+    "reviewed": true
+  },
+  "ui.diploma.failed": {
+    "src": "The diploma could not be made. Try again.",
+    "reviewed": true
+  },
+  "ui.diploma.nameMissing": {
+    "src": "Enter the name to print on the diploma.",
+    "reviewed": true
+  },
+  "ui.diploma.nameLong": {
+    "src": "Use 48 characters or fewer.",
+    "reviewed": true
+  },
+  "ui.diploma.nameInvalid": {
+    "src": "That name cannot be printed. Use letters, spaces, hyphens, or apostrophes.",
+    "reviewed": true
+  },
+  "ui.diploma.eyebrow": {
+    "src": "Field Notes",
+    "reviewed": true
+  },
+  "ui.diploma.kicker": {
+    "src": "School of security testing",
+    "reviewed": true
+  },
+  "ui.diploma.certifies": {
+    "src": "This certifies that",
+    "reviewed": true
+  },
+  "ui.diploma.completed": {
+    "src": "has completed the Field Notes school of security testing.",
+    "reviewed": true
+  },
+  "ui.diploma.wings": {
+    "src": "This is just the basics, but you are now ready to try your wings.",
+    "reviewed": true
+  },
+  "ui.diploma.issued": {
+    "src": "Issued {date}",
+    "reviewed": true
+  },
+  "ui.diploma.photo": {
+    "src": "Created with Grok",
+    "reviewed": true
+  },
+  "ui.banner.missing": {
+    "src": "Parts of this lesson are not translated yet and are shown in English.",
+    "reviewed": true
+  },
+  "ui.banner.outdated": {
+    "src": "The English version of this lesson was updated after it was translated.",
+    "reviewed": true
+  },
+  "ui.banner.draft": {
+    "src": "This translation is a machine draft that a native speaker has not reviewed yet.",
+    "reviewed": true
+  },
+  "ui.reader.title": {
+    "src": "Reading copy",
+    "reviewed": true
+  },
+  "ui.reader.contents": {
+    "src": "Contents",
+    "reviewed": true
+  },
+  "ui.reader.skip": {
+    "src": "Skip to the lessons",
+    "reviewed": true
+  },
+  "ui.reader.p1": {
+    "src": "This file is the lesson text from the School of Testing. A browser is enough to read it, offline.",
+    "reviewed": true
+  },
+  "ui.reader.p2": {
+    "src": "The full course runs Field Notes beside this text: a small notebook with flaws you find by sending requests. That is recommended because it would mean a stronger experiential learning.",
+    "reviewed": true
+  },
+  "ui.reader.p3": {
+    "src": "Steps in the green “Try yourself” sections are what you would do in Field Notes, so you can try the same on an application you are allowed to test. Buttons that open the notebook are left out. A sentence may still mention a button or the page beside the text.",
+    "reviewed": true
+  },
+  "ui.reader.p4": {
+    "src": "Open “Check your thinking” after you have answered the question. Nothing in this file is saved or uploaded. To keep a PDF, use the browser’s print dialog. The answers are included in the print.",
+    "reviewed": true
+  },
+  "checks.idor.ok": {
+    "src": "{user} opened note {note}, which belongs to {owner}.",
+    "reviewed": true
+  },
+  "checks.idor.none": {
+    "src": "No signed-in person has opened a note they do not own.",
+    "reviewed": true
+  },
+  "checks.clientLength.user": {
+    "src": "{name} is saved, and it is {length} characters.",
+    "reviewed": true
+  },
+  "checks.clientLength.save": {
+    "src": "A display name of {length} characters was saved.",
+    "reviewed": true
+  },
+  "checks.clientLength.none": {
+    "src": "Every display name is still 20 characters or fewer.",
+    "reviewed": true
+  },
+  "checks.clientRole.user": {
+    "src": "{user} has the role admin.",
+    "reviewed": true
+  },
+  "checks.clientRole.save": {
+    "src": "A profile save set a role of admin.",
+    "reviewed": true
+  },
+  "checks.clientRole.none": {
+    "src": "Every account still has the role member.",
+    "reviewed": true
+  },
+  "checks.xss.ok": {
+    "src": "A search included this text: {text}",
+    "reviewed": true
+  },
+  "checks.xss.none": {
+    "src": "No search has included a < character yet.",
+    "reviewed": true
+  },
+  "checks.sqli.leaked": {
+    "src": "A search returned note {notes} to someone who does not own all of those notes.",
+    "reviewed": true
+  },
+  "checks.sqli.error": {
+    "src": "A search made the database reject the command, and the page showed that failure.",
+    "reviewed": true
+  },
+  "checks.sqli.none": {
+    "src": "Search has not returned another person’s note, and it has not shown a database error.",
+    "reviewed": true
+  },
+  "checks.csrf.foreign": {
+    "src": "A profile save arrived with Sec-Fetch-Site “{site}”.",
+    "reviewed": true
+  },
+  "checks.csrf.foreignFrom": {
+    "src": "A profile save arrived with Sec-Fetch-Site “{site}” from {origin}.",
+    "reviewed": true
+  },
+  "checks.csrf.foreignNoSite": {
+    "src": "A profile save arrived with Sec-Fetch-Site “not set”.",
+    "reviewed": true
+  },
+  "checks.csrf.foreignNoSiteFrom": {
+    "src": "A profile save arrived with Sec-Fetch-Site “not set” from {origin}.",
+    "reviewed": true
+  },
+  "checks.csrf.self": {
+    "src": "Profile was saved from Field Notes itself (Sec-Fetch-Site: {site}). Use the button on the school page.",
+    "reviewed": true
+  },
+  "checks.csrf.selfNoSite": {
+    "src": "Profile was saved from Field Notes itself (Sec-Fetch-Site: not set). Use the button on the school page.",
+    "reviewed": true
+  },
+  "checks.csrf.none": {
+    "src": "Profile has not been saved in this session.",
+    "reviewed": true
+  },
+  "checks.apiData.ok": {
+    "src": "The notes API was requested. The interesting part is the response body, in the network panel.",
+    "reviewed": true
+  },
+  "checks.apiData.none": {
+    "src": "The notes API has not been requested yet. Focus the filter box on the home page.",
+    "reviewed": true
+  },
+  "checks.enumeration.both": {
+    "src": "A failed sign-in for a name that does not exist ({unknown}) and one for a name that does ({known}) were both recorded. Compare the two messages.",
+    "reviewed": true
+  },
+  "checks.enumeration.unknown": {
+    "src": "A failed sign-in for a name that does not exist is recorded. Now fail with a name that does exist.",
+    "reviewed": true
+  },
+  "checks.enumeration.known": {
+    "src": "A failed sign-in for a real username is recorded. Now fail with a name that does not exist.",
+    "reviewed": true
+  },
+  "checks.enumeration.none": {
+    "src": "No failed sign-in is recorded yet.",
+    "reviewed": true
+  },
+  "checks.storedXss.ok": {
+    "src": "{viewer} opened the Band page while {authors} had markup in a display name.",
+    "reviewed": true
+  },
+  "checks.storedXss.author": {
+    "src": "{user} has markup in the display name. Now open the Band page as someone else.",
+    "reviewed": true
+  },
+  "checks.storedXss.none": {
+    "src": "No display name contains markup yet.",
+    "reviewed": true
+  },
+  "checks.logoutReuse.ok": {
+    "src": "A session that had been signed out was accepted again for {user} on {path}.",
+    "reviewed": true
+  },
+  "checks.logoutReuse.none": {
+    "src": "No signed-out session has been used again.",
+    "reviewed": true
+  },
+  "checks.openRedirect.offsite": {
+    "src": "After sign-in, Field Notes sent {user} to {target}.",
+    "reviewed": true
+  },
+  "checks.openRedirect.onsite": {
+    "src": "After sign-in, Field Notes followed next to {target}. Now try an address on another site.",
+    "reviewed": true
+  },
+  "checks.openRedirect.none": {
+    "src": "No sign-in has followed a next address yet.",
+    "reviewed": true
+  },
+  "checks.rate.ok": {
+    "src": "{user} signed in after {count} failed attempts. Those attempts did not block this sign-in.",
+    "reviewed": true
+  },
+  "checks.rate.none": {
+    "src": "Nobody has failed five times and then signed in.",
+    "reviewed": true
+  },
+  "checks.crash.ok": {
+    "src": "{method} {path} came back as 500 with a stack trace.",
+    "reviewed": true
+  },
+  "checks.crash.none": {
+    "src": "No unhandled error is recorded. /api/notes/9999 is a normal not-found and does not count.",
+    "reviewed": true
+  }
+}
