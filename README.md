@@ -19,7 +19,7 @@ language (`npm run i18n -- add <code> "<name>"`).
 
 The lessons are also a single HTML file. Open it in a browser and read it offline. It contains the lesson text, the diagrams, the sample requests, and the questions. Field Notes and the exercises are left out.
 
-Open `reading/security-school-en.html` in Chrome, Edge, Firefox, or Safari. The Swedish draft is `reading/security-school-sv.html`. Double-click the file, or drag it onto a browser window. Open “Check your thinking” after you have answered the question. To save a PDF, press **Ctrl+P** (**Command+P** on a Mac) and choose **Save as PDF**. The answers are included in the print.
+Open `reading/security-school-en.html` in Chrome, Edge, Firefox, or Safari. Swedish tanslation is `reading/security-school-sv.html`. Double-click the file, or drag it onto a browser window. Open “Check your thinking” after you have answered the question. To save a PDF, press **Ctrl+P** (**Command+P** on a Mac) and choose **Save as PDF**. The answers are included in the print.
 
 Nothing in the file is saved or uploaded. A sentence may still mention a button or the page beside the text. Those steps describe what you would do in Field Notes, or on an application you were allowed to test.
 
